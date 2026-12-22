@@ -59,6 +59,9 @@ Los PDF usan fuentes libres incluidas en TeX Live y Overleaf: IBM Plex Sans Cond
 
 ## Licencia
 
-[CC BY-NC-SA 4.0](LICENSE): puedes compartirla y adaptarla sin fines comerciales, citando la fuente y con la misma licencia.
+- **Código LaTeX** (estilo, macros, plantillas y archivos `.tex`): [AGPL-3.0](LICENSE).
+- **Contenido** (textos, imágenes y PDF): [CC BY-NC-SA 4.0](LICENSE-CONTENIDO). Puedes compartirlo y adaptarlo sin fines comerciales, citando la fuente y con la misma licencia.
+
+Los archivos de `secciones/` llevan las dos: el código, AGPL; el texto que contienen, CC BY-NC-SA.
 
 La maquetación se basa en la [edición A5 de GhostNet](https://github.com/sqtactical/GhostNet-A5), adaptación de [GhostNet](https://github.com/s2underground/GhostNet) (© 2024 S2 Underground, CC BY-NC-SA 4.0). El proyecto no está afiliado a S2 Underground ni respaldado por ellos.
