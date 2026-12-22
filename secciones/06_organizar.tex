@@ -1,0 +1,283 @@
+% =====================================================================
+%  6. Organizar la partida
+% =====================================================================
+
+% ---------------------------------------------------------------- Plan de canales
+\paginab{Plan de canales}\label{sec:organizar}
+
+Si todo el bando habla en el mismo canal, se satura enseguida. Lo normal es separar
+\textbf{redes}: un canal por escuadra y otro para los jefes.
+
+\tit{Ejemplo para un bando con dos escuadras}
+\begin{tabularx}{\linewidth}{|P{22mm}|>{\centering\arraybackslash}m{11mm}|>{\centering\arraybackslash}m{11mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Red} & \cab{Canal} & \cab{Tono} & \cab{Quién escucha} \\ \hline
+\cellcolor{amarillo}\textbf{Mando} & 3 & 17 & Mando y jefes de escuadra
+  (Martillo, Alfa 6, Bravo 6). \\ \hline
+\cellcolor{celeste}\textbf{Alfa} & 5 & 24 & Toda la escuadra Alfa. \\ \hline
+\cellcolor{verdesuave}\textbf{Bravo} & 11 & 9 & Toda la escuadra Bravo. \\ \hline
+\cellcolor{grisclaro}\textbf{Alternativo} & 14 & 31 & Todos, si falla su canal
+  (palabra clave «Tormenta»). \\ \hline
+\cellcolor{rojoclaro}\textbf{Organización} & \multicolumn{2}{c|}{La que diga} &
+  Emergencias reales y avisos del organizador. \\ \hline
+\end{tabularx}
+
+\tit{Reglas para elegir canales}
+\begin{itemize}
+\item \textbf{Separad los canales} de las redes: entre canales contiguos (5 y 6) puede
+  colarse algo de una en la otra si las radios están muy cerca.
+\item \textbf{Usad subtono} en todos, y diferente en cada red.
+\item \textbf{Evitad} el canal 1 y el 8 sin subtono, y los que use la organización.
+\item \textbf{Mirad qué radio es la más limitada}: si alguna solo tiene 8 canales, el plan
+  tiene que caber en los canales 1 a 8.
+\item \textbf{Comprobad} con Monitor que los canales elegidos están libres en el campo
+  antes de empezar (y llevad uno de reserva).
+\end{itemize}
+
+\tit{Quién tiene qué}
+Los \textbf{jugadores} solo necesitan su canal de escuadra. Los \textbf{jefes de
+escuadra} necesitan su escuadra y la red de mando: con dos radios, o una con doble
+escucha (página~\pageref{pag:dosradios}). El \textbf{mando} escucha la red de mando y,
+si puede, el canal de la organización.
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Equipo pequeño (hasta 6--8):} un solo canal para todos basta. Lo importante es
+tener un canal alternativo acordado y que todos sepan cuándo cambiar.
+\end{bloque}
+
+% ---------------------------------------------------------------- Estructura de la red
+\paginab{Estructura de la red}
+
+Cada red tiene un \textbf{jefe de red}: el que manda en ese canal. En la red de escuadra
+es el jefe de escuadra; en la red de mando, el mando.
+
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,
+  caja/.style={draw=black,line width=\grosor,minimum width=19mm,minimum height=8mm,
+    align=center,font=\small\bfseries},
+  jug/.style={draw=black,line width=0.8pt,minimum width=10mm,minimum height=6mm,
+    font=\footnotesize,fill=white}]
+  % red de mando
+  \fill[amarillo!35] (-48,22) rectangle (48,37);
+  \node[font=\footnotesize\bfseries,anchor=north west] at (-47,36.5) {Red de mando (canal 3)};
+  \node[caja,fill=amarillo] (m) at (0,30) {Martillo};
+  % redes de escuadra
+  \fill[celeste!60] (-48,-12) rectangle (-2,16);
+  \fill[verdesuave] (2,-12) rectangle (48,16);
+  \node[font=\footnotesize\bfseries,anchor=south west] at (-47,-11.5) {Red Alfa (canal 5)};
+  \node[font=\footnotesize\bfseries,anchor=south west] at (3,-11.5) {Red Bravo (canal 11)};
+  \node[caja,fill=celeste] (a) at (-25,10) {Alfa 6};
+  \node[caja,fill=verdesuave] (b) at (25,10) {Bravo 6};
+  \foreach \x/\n in {-40/1,-30/2,-20/3,-10/4}{\node[jug] (a\n) at (\x,-3) {A\n};
+    \draw[line width=0.7pt] (a.south) -- (a\n.north);}
+  \foreach \x/\n in {10/1,20/2,30/3,40/4}{\node[jug] (b\n) at (\x,-3) {B\n};
+    \draw[line width=0.7pt] (b.south) -- (b\n.north);}
+  \draw[line width=1.6pt,amarillo!70!black] (m) -- (a);
+  \draw[line width=1.6pt,amarillo!70!black] (m) -- (b);
+\end{tikzpicture}
+\end{center}
+
+\tit{Quién habla en cada red}
+\begin{itemize}
+\item En la \textbf{red de escuadra} habla toda la escuadra: contactos, estado,
+  órdenes del jefe.
+\item En la \textbf{red de mando} solo hablan los jefes. Un jugador nunca transmite en
+  la red de mando, salvo que el jefe esté eliminado y le toque sustituirle.
+\item El \textbf{jefe de escuadra} es el puente: resume lo que pasa en su escuadra para
+  el mando, y transmite a su escuadra las órdenes del mando.
+\end{itemize}
+
+\tit{Qué sube y qué baja}
+\begin{tabularx}{\linewidth}{|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Sube al mando} & \cab{Baja a la escuadra} \\ \hline
+Contactos importantes, informes SALUTE, posición al llegar a cada punto, estado en
+  resumen, peticiones de refuerzo. &
+Órdenes, cambios de plan, situación de las escuadras vecinas, palabras clave,
+  avisos de la organización. \\ \hline
+\end{tabularx}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Si cae el jefe:} decid antes quién le sustituye (normalmente el número 5). El
+sustituto se lo comunica al mando en cuanto pueda: «Martillo, aquí Alfa 5, asumo
+Alfa».
+\end{bloque}
+
+% ---------------------------------------------------------------- PACE
+\paginab{Plan PACE}\label{pag:pace}
+
+Las radios fallan: pilas, interferencias, alcance, una radio perdida. Un plan
+\textbf{PACE} decide de antemano qué hacer cuando falla el medio principal, para no
+improvisar en mitad del caos.
+
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{6mm}|P{20mm}|L|}
+\hline
+\rowcolor{grisclaro}\multicolumn{2}{|l|}{\cab{Nivel}} & \cab{Ejemplo} \\ \hline
+\cellcolor{si}\textbf{P} & \textbf{Principal} & Radio, canal de escuadra (5, tono
+  24). \\ \hline
+\cellcolor{quiza}\textbf{A} & \textbf{Alternativo} & Radio, canal alternativo (14, tono
+  31), al oír «Tormenta» o si el principal no funciona en 2 minutos. \\ \hline
+\cellcolor{naranjaclaro}\textbf{C} & \textbf{Contingencia} & Enlace a pie: un jugador
+  lleva el mensaje en persona, o reunión en el Depósito cada hora en punto. \\ \hline
+\cellcolor{no}\textbf{E} & \textbf{Emergencia} & Silbato: tres pitidos largos =
+  reunión en el último punto de reunión. \\ \hline
+\end{tabularx}
+
+\tit{Cuándo se cambia de nivel}
+Tiene que estar claro \textbf{qué hace saltar al siguiente nivel}, para que todos
+cambien a la vez sin hablarlo:
+\begin{itemize}
+\item \textbf{Por orden}: el jefe dice la palabra clave («Tormenta»).
+\item \textbf{Por silencio}: si en tu canal no contesta nadie durante un tiempo
+  acordado (por ejemplo, 2 o 3 intentos en 2 minutos).
+\item \textbf{Por interferencias}: si el canal se vuelve inútil por ruido u otros
+  grupos.
+\end{itemize}
+
+\tit{Volver}
+Acordad también cómo se vuelve al principal: por ejemplo, cada cuarto de hora en punto
+se prueba el canal principal durante un minuto.
+
+\tit{Reglas de un buen PACE}
+\begin{itemize}
+\item Cuanto más abajo, más \textbf{independiente}: el alternativo resuelve un canal malo,
+  pero la contingencia y la emergencia no pueden depender de la radio.
+\item \textbf{Sencillo}: si hay que pensar demasiado para aplicarlo, no se aplicará.
+\item \textbf{Ensayado}: probad un cambio de canal en la zona segura.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Ficha:} el PACE del equipo se rellena en la página~\pageref{pag:fichapace} y
+cada jugador lleva su parte, guardada: rellena, es \textbf{información sensible}.
+\end{bloque}
+
+% ---------------------------------------------------------------- Senas
+\paginab{Señales de mano}\label{pag:senas}
+
+En silencio o a corta distancia, las señas son más rápidas y discretas que la radio. Lo
+importante es que todo el equipo use \textbf{las mismas} y se las pase de uno en uno:
+quien la ve, la repite al siguiente.
+
+\begin{tabularx}{\linewidth}{|P{25mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Seña} & \cab{Cómo se hace} \\ \hline
+\textbf{Alto} & Brazo en alto, puño cerrado. Todos se paran y se quedan quietos. \\
+\hline
+\textbf{Agacharse} & Brazo extendido, palma hacia abajo, y bajar la mano varias
+  veces. \\ \hline
+\textbf{Enemigo} & Pulgar hacia abajo; después apunta con la mano plana hacia
+  donde está. \\ \hline
+\textbf{Mirar / vigilar} & Dos dedos hacia tus ojos y después hacia donde hay que
+  mirar. \\ \hline
+\textbf{Escuchar} & Mano ahuecada detrás de la oreja. \\ \hline
+\textbf{Avanzar} & Brazo extendido hacia atrás, y llevarlo hacia delante con la mano
+  plana. \\ \hline
+\textbf{Sígueme} & Mano hacia delante en la dirección de marcha, señalándote antes. \\
+\hline
+\textbf{Reunión} & Mano sobre la cabeza, girando en círculo. \\ \hline
+\textbf{Repliegue} & Brazo extendido, mano plana, dar la vuelta y señalar hacia
+  atrás. \\ \hline
+\textbf{Cúbreme} & Mano sobre la cabeza, palma abajo, y señalar la zona a cubrir. \\
+\hline
+\textbf{Número} & Dedos extendidos, a la altura del pecho, para que no se vean de
+  lejos. \\ \hline
+\textbf{Necesito munición} & Golpear con la mano un portacargador vacío. \\ \hline
+\textbf{Mi radio no va} & Señalar la oreja y negar con la cabeza. \\ \hline
+\textbf{Entendido} & Pulgar arriba o mano en «OK». \\ \hline
+\end{tabularx}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Practicadlas:} diez minutos antes de la partida bastan para repasarlas. Si un
+equipo usa señas propias, que las apunte y las enseñe a los nuevos.
+\end{bloque}
+
+% ---------------------------------------------------------------- Sin radio
+\paginab{Sin radio: voz, silbato y luz}
+
+\tit{Voz}
+Dentro del alcance de la voz, gritar es más rápido que la radio. Usad frases cortas y
+siempre iguales:
+
+\begin{tabularx}{\linewidth}{|P{27mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Grito} & \cab{Significado} \\ \hline
+\textbf{«¡Contacto!»} + dirección & He visto enemigos. \\ \hline
+\textbf{«¡Muevo!»} & Voy a cambiar de posición: cubridme. \\ \hline
+\textbf{«¡Muévete!»} & Te cubro, puedes moverte. \\ \hline
+\textbf{«¡Cargando!»} & Estoy cambiando de cargador: no puedo disparar. \\ \hline
+\textbf{«¡Listo!»} & Vuelvo a estar en posición y disparando. \\ \hline
+\textbf{«¡Granada!»} & Granada (si las normas las permiten). \\ \hline
+\textbf{«¡Baja!»} & Estoy eliminado o hay un compañero eliminado. \\ \hline
+\end{tabularx}
+
+\tit{Silbato}
+Un silbato se oye más lejos que la voz y funciona aunque se acaben las pilas. Pocos
+códigos y muy distintos:
+
+\begin{tabularx}{\linewidth}{|P{27mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Pitidos} & \cab{Significado (ejemplo)} \\ \hline
+\textbf{1 largo} & Atención: mirad al jefe. \\ \hline
+\textbf{2 largos} & Avanzad. \\ \hline
+\textbf{3 largos} & Reunión en el último punto de reunión. \\ \hline
+\textbf{Cortos y seguidos} & Repliegue inmediato. \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+{\footnotesize Comprobad que no coinciden con las señales del organizador: en muchos
+campos, un silbato largo es el inicio o el fin de la partida.}
+
+\tit{Luz}
+De noche, una linterna con \textbf{filtro rojo} sirve para hacer señas cortas sin
+deslumbrar. Acordad pocos códigos (un destello = aquí estoy; tres = reunión) y no la
+encendáis apuntando hacia el enemigo. Los marcadores luminosos o las luces químicas
+ayudan a identificar a los tuyos, si las normas lo permiten.
+
+\tit{Enlace a pie}
+Cuando nada más funciona, un jugador lleva el mensaje. Que lo lleve \textbf{por
+escrito} o que lo repita en voz alta antes de salir, para que no cambie por el camino.
+
+% ---------------------------------------------------------------- Briefing
+\paginab{Briefing de comunicaciones}
+
+Antes de cada partida, cinco minutos en la zona segura evitan la mayoría de los
+problemas. El jefe repasa esta lista con todo el equipo:
+
+\begin{bloque}[celeste]
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{@{}m{5mm}L@{}}
+\casilla & \textbf{Radios}: encendidas, pilas cargadas, repuestos en la mochila. \\
+\casilla & \textbf{Ajustes}: canal y subtono de cada red, VOX y pitidos apagados,
+  bloqueo de teclas puesto. \\
+\casilla & \textbf{Prueba de radio}: cada uno dice su indicativo y el jefe confirma
+  «alto y claro». \\
+\casilla & \textbf{Indicativos}: quién es quién, quién sustituye al jefe, quién es el
+  médico. \\
+\casilla & \textbf{Puntos de referencia}: nombres de los sitios del campo, sobre el
+  mapa si lo hay. \\
+\casilla & \textbf{Palabras clave}: repasadlas en voz alta. \\
+\casilla & \textbf{PACE}: canal alternativo, cuándo se cambia, punto de reunión,
+  silbato. \\
+\casilla & \textbf{Seguridad}: orden de alto el fuego, canal de la organización,
+  botiquín y dirección del campo. \\
+\casilla & \textbf{Señas}: repaso rápido de las del equipo. \\
+\casilla & \textbf{Fichas}: cada jefe con su copia del plan; los jugadores, con la
+  chuleta. \\
+\end{tabularx}
+\end{bloque}
+
+\tit{La prueba de radio}
+\begin{bloque}[grisclaro]
+\textbf{Alfa 6:} «Alfa, aquí Alfa 6, comprobación de radio, cambio.»\par
+\textbf{Alfa 1:} «Alfa 1, alto y claro.»\par
+\textbf{Alfa 2:} «Alfa 2, alto y claro.»\par
+\textbf{Alfa 3:} «Alfa 3, débil pero legible.»\par
+\textbf{Alfa 6:} «Recibido. Alfa 3, revisa antena y pilas. Corto.»
+\end{bloque}
+
+Contestad en orden de número, sin esperar a que os nombren uno a uno. Repetid la prueba
+\textbf{alejados unos 100 metros} si podéis: dos radios pegadas siempre se oyen.

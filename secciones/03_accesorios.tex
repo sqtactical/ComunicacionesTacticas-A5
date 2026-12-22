@@ -1,0 +1,455 @@
+% =====================================================================
+%  3. Montaje y accesorios
+% =====================================================================
+
+% ---------------------------------------------------------------- Donde llevar la radio
+\paginab{Dónde llevar la radio}\label{sec:accesorios}\label{pag:montaje}
+
+Una radio que no puedes tocar sin quitarte el equipo sirve de poco: tienes que poder
+\textbf{cambiar de canal, subir el volumen o mirar la pantalla} con una mano y sin
+dejar de vigilar. Por eso, mejor \textbf{delante y accesible} que en la espalda.
+
+\begin{center}
+\begin{tikzpicture}[x=0.9mm,y=0.9mm,
+  ok/.style={circle,fill=verdefuerte,text=white,font=\bfseries\footnotesize,inner sep=0.8pt,
+    minimum size=4.6mm,draw=white,line width=0.6pt},
+  no/.style={circle,fill=rojo,text=white,font=\bfseries\footnotesize,inner sep=0.8pt,
+    minimum size=4.6mm,draw=white,line width=0.6pt}]
+  \definecolor{oliva}{HTML}{6E6A45}
+  \definecolor{olivaosc}{HTML}{4C4930}
+  % --- silueta de frente
+  \fill[grisclaro!80!black!25] (0,79) circle (7.5);
+  \fill[grisclaro!80!black!25] (-9,68) -- (-27,64) .. controls (-34,62) .. (-35,52)
+     -- (-44,14) -- (-37,12) -- (-30,42) -- (-29,0) -- (29,0) -- (30,42) -- (37,12)
+     -- (44,14) -- (35,52) .. controls (34,62) .. (27,64) -- (9,68) -- cycle;
+  % --- hombreras
+  \foreach \s in {-1,1}{
+    \fill[oliva] (\s*9,68) -- (\s*16,67) -- (\s*22,33) -- (\s*14,33) -- cycle;
+    \draw[olivaosc,line width=0.6pt] (\s*9,68) -- (\s*16,67) -- (\s*22,33) -- (\s*14,33) -- cycle;}
+  % --- cinta de cintura
+  \fill[olivaosc] (-29,7) rectangle (29,10);
+  % --- panel con portacargadores
+  \fill[oliva] (-26,10) rectangle (26,33); \draw[olivaosc,line width=0.8pt] (-26,10) rectangle (26,33);
+  \foreach \x in {-17,-5.5,6}{
+    \fill[black!70] (\x+1.5,31) rectangle (\x+9.5,36);
+    \fill[oliva!85!white] (\x,12) rectangle (\x+11,32);
+    \draw[olivaosc,line width=0.7pt] (\x,12) rectangle (\x+11,32);
+    \draw[olivaosc,line width=0.5pt] (\x,26) -- (\x+11,26);}
+  % --- bolsillo de radio en el lateral (lado izquierdo del jugador = derecha del dibujo)
+  \fill[oliva!85!white] (26,13) rectangle (34,31); \draw[olivaosc,line width=0.7pt] (26,13) rectangle (34,31);
+  \fill[black!80] (27.5,29) rectangle (32.5,33);
+  \draw[black,line width=1.6pt] (30,33) -- (30,48);
+  % --- PTT en la hombrera izquierda del jugador
+  \fill[black] (15.5,47) rectangle (19.5,52);
+  \draw[black,line width=0.6pt] (19.5,49) .. controls (25,45) .. (29,33);
+  % --- bolsa de descarga baja (no)
+  \fill[oliva!70!white] (-27,-9) rectangle (-15,7); \draw[olivaosc,line width=0.7pt] (-27,-9) rectangle (-15,7);
+  % --- marcas
+  \node[ok] at (37,24) {1};
+  \node[ok] at (35,46) {2};
+  \node[ok] at (11,50) {3};
+  \node[no] at (0,21) {A};
+  \node[no] at (-21,-1) {B};
+  % --- silueta de espalda, pequeña
+  \begin{scope}[shift={(78,10)},scale=0.55]
+    \fill[grisclaro!80!black!25] (0,79) circle (7.5);
+    \fill[grisclaro!80!black!25] (-9,68) -- (-27,64) .. controls (-34,62) .. (-35,52)
+       -- (-44,14) -- (-37,12) -- (-30,42) -- (-29,0) -- (29,0) -- (30,42) -- (37,12)
+       -- (44,14) -- (35,52) .. controls (34,62) .. (27,64) -- (9,68) -- cycle;
+    \fill[oliva] (-20,14) rectangle (20,62); \draw[olivaosc,line width=0.8pt] (-20,14) rectangle (20,62);
+    \fill[oliva!85!white] (-14,20) rectangle (14,40); \draw[olivaosc] (-14,20) rectangle (14,40);
+    \node[no,scale=1.4] at (0,48) {C};
+    \node[font=\footnotesize,anchor=north] at (0,-2) {de espaldas};
+  \end{scope}
+  \node[font=\footnotesize,anchor=north] at (0,-10) {de frente};
+\end{tikzpicture}
+\end{center}
+
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{5mm}|L|}
+\hline
+\cellcolor{si}\textbf{1} & \textbf{Bolsillo de radio en el lateral del panel}, en el lado
+  de la mano que no dispara: la tocas sin mirar y la antena queda por encima. \\ \hline
+\cellcolor{si}\textbf{2} & \textbf{Antena vertical y despejada}, por encima del hombro. \\
+\hline
+\cellcolor{si}\textbf{3} & \textbf{PTT en la hombrera o en el pecho}, a mano sin soltar la
+  réplica. \\ \hline
+\cellcolor{no}\textbf{A} & \textbf{Entre los cargadores o detrás de la placa}: el metal y
+  el cuerpo tapan la señal, y no ves la pantalla. \\ \hline
+\cellcolor{no}\textbf{B} & \textbf{Bolsa de descarga o cinturón bajo}: antena tapada,
+  se engancha y la pierdes al tumbarte. \\ \hline
+\cellcolor{no}\textbf{C} & \textbf{Espalda o mochila}: no puedes cambiar de canal ni
+  comprobarla sin ayuda. Solo para una segunda radio con la antena reubicada
+  (página~\pageref{pag:antena}). \\ \hline
+\end{tabularx}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Aprende tu radio a ciegas:} cuenta los «clics» del selector de canales y prueba
+a cambiar de canal y de volumen con guantes y sin mirar.
+\end{bloque}
+
+% ---------------------------------------------------------------- Fundas
+\paginab{La funda de la radio}\label{pag:fundas}
+
+La funda (\textit{pouch}) decide si llegas a los mandos y si la radio sigue ahí al final del
+día. Busca que \textbf{sujete, deje ver y no tape la antena}.
+
+\tit{Tipos}
+\begin{tabularx}{\linewidth}{|P{31mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Tipo} & \cab{A favor} & \cab{En contra} \\ \hline
+\textbf{Abierta con goma} & Botones y pantalla a la vista; se saca rápido. & Menos protegida
+  del barro. Ata la radio con una cuerda. \\ \hline
+\textbf{Con tapa} & Protege de golpes y agua. & Tapa los mandos y a veces dobla la antena. \\
+\hline
+\textbf{Rígida o de polímero} & Muy firme, no baila. & Solo vale para un modelo. \\ \hline
+\textbf{Hueco en el fajín lateral} & Muy pegada al cuerpo; no estorba al tumbarte. & Cuesta
+  más llegar a los botones. \\ \hline
+\end{tabularx}
+
+\tit{Modelos de ejemplo}
+\begin{tabularx}{\linewidth}{|P{44mm}|L|}
+\hline
+\rowcolor{verdesuave}\cab{Radio pequeña (UV-5R, PMR)} & \cab{Detalles} \\ \hline
+\textbf{OneTigris Tactical Radio Holder} & Abierta, con desagüe. Hecha para UV-5R, BF-F8 y
+  UV-82. \\ \hline
+\textbf{Novritsch Small Radio Pouch} & Goma y solapa que deja libre la rueda de encendido y
+  la antena. Cabe una UV-5R. \\ \hline
+\textbf{Condor Handheld Radio} & Con la UV-5R entra muy justa; mejor para una PMR pequeña. \\
+\hline
+\rowcolor{equipogris}\cab{Radio grande (PRC-148/152)} & \cab{Detalles} \\ \hline
+\textbf{8Fields MBITR} y similares & Alta, con gomas de sujeción. Una radio pequeña baila
+  dentro. \\ \hline
+\end{tabularx}
+
+\tit{Cómo elegirla y montarla}
+\begin{itemize}
+\item \textbf{Mide tu radio con la batería puesta}: ancho, fondo y alto. Las baterías grandes
+  cambian la medida.
+\item \textbf{Antena hacia fuera y hacia arriba}, sin quedar aplastada bajo el brazo.
+\item \textbf{Clavija accesible}: comprueba que la funda deja sitio al conector lateral.
+\item \textbf{Pasa bien las tiras MOLLE}, entrelazadas en todas las filas. Si no, la funda
+  cuelga y golpea.
+\item \textbf{Zurdos}: todo igual, pero en el lado contrario.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Sin gastar:} un portacargadores abierto de fusil suele servir para una UV-5R. Pon algo
+de espuma en el fondo y una goma por encima.
+\end{bloque}
+
+% ---------------------------------------------------------------- BNC en la radio
+\paginam{El BNC en la radio}\label{pag:bnc}
+
+La idea: enroscar en la radio un \textbf{adaptador de SMA a BNC} y no volver a tocar esa rosca.
+Desde ahí conectas la antena o el cable de la hombrera con \textbf{un cuarto de vuelta}, y sacas
+la radio del chaleco en un segundo. No hace falta comprar antenas nuevas: con otro adaptador,
+\textbf{las SMA de siempre valen}.
+
+\begin{bloque}[rojoclaro]
+\textbf{Solo en radios con antena desmontable} y con licencia. En una PMR446 la antena es fija:
+abrirla para cambiarla la deja fuera de la homologación.
+\end{bloque}
+
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={font=\footnotesize,align=center},
+  c/.style={draw=black,line width=0.8pt,minimum height=10mm,inner sep=1mm}]
+  \node[c,fill=grisclaro,minimum width=16mm] (r) at (8,0) {\textbf{Radio}\\SMA};
+  \node[c,fill=crema,minimum width=27mm] (d) at (35,0) {\textbf{Adaptador fijo}\\SMA -- BNC};
+  \node[c,fill=verdesuave,minimum width=62mm] (a) at (96,7) {\textbf{Antena en la radio}\\BNC de fábrica, o SMA con adaptador};
+  \node[c,fill=celeste,minimum width=62mm] (e) at (96,-7) {\textbf{Cable a la hombrera}\\BNC -- BNC o BNC -- SMA};
+  \draw[line width=1.6pt] (r)--(d);
+  \draw[line width=1.2pt] (d.east)--(57,0) (57,7)--(57,-7) (57,7)--(a.west) (57,-7)--(e.west);
+  \node[font=\footnotesize\bfseries] at (35,-9) {un cuarto de vuelta};
+\end{tikzpicture}
+\end{center}
+
+\tit{Qué pieza comprar}
+\begin{tabularx}{\linewidth}{|L|P{42mm}|P{42mm}|}
+\hline
+\rowcolor{grisclaro}\cab{Para qué} & \cab{Baofeng, Quansheng, \mbox{AnyTone}} & \cab{Yaesu} \\ \hline
+\textbf{En la radio}, fijo & SMA hembra -- BNC hembra & SMA macho -- BNC hembra \\ \hline
+\textbf{En la antena}, para ponerla directa en la radio & BNC macho -- SMA macho &
+  BNC macho -- SMA hembra \\ \hline
+\textbf{En la antena}, al final de un cable BNC--BNC & BNC hembra -- SMA macho &
+  BNC hembra -- SMA hembra \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+\textbf{Para no liarte:} el SMA \textbf{macho} tiene un pin en el centro; el \textbf{hembra}, un
+agujero. Mira tu radio antes de comprar. Todo de \textbf{50 ohmios}: los BNC de vídeo, de 75, se
+parecen mucho.
+
+\tit{Montarlo en la radio}
+\begin{enumerate}[leftmargin=5mm]
+\item Elige un adaptador con \textbf{base ancha o faldón}, que apoye en la carcasa.
+\item Quita la antena y enróscalo \textbf{a mano}, sin alicates, hasta el tope.
+\item Si queda hueco, pon una arandela de goma: así la fuerza la aguanta la carcasa y no el
+  conector.
+\item Tira de lado con suavidad: no debe moverse. Revísalo antes de cada partida.
+\end{enumerate}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{La pega:} los adaptadores suben la antena unos centímetros y hacen más \textbf{palanca}.
+Con una antena larga directa en la radio, ve con cuidado al tumbarte; o usa el cable.
+\end{bloque}
+
+% ---------------------------------------------------------------- Reubicar la antena
+\paginaa{La antena, en la hombrera}\label{pag:antena}
+
+Con el BNC en la radio, reubicar la antena es conectar un cable. La radio va donde te resulte
+cómoda y la antena, arriba: en la \textbf{hombrera} o en lo alto de la \textbf{mochila}, sin el
+cuerpo delante. Compensa sobre todo a radioperadores y a quien lleva dos radios.
+
+\tit{Las dos formas habituales}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={font=\footnotesize,align=center},
+  c/.style={draw=black,line width=0.8pt,minimum height=10mm,inner sep=0.8mm}]
+  \node[anchor=west,font=\small] at (0,8.5) {\textbf{A. Cable BNC--BNC}, el más fácil de encontrar y de sustituir};
+  \node[c,fill=grisclaro,minimum width=14mm] (r) at (7,0) {\textbf{Radio}\\SMA};
+  \node[c,fill=crema,minimum width=23mm] (d) at (30,0) {\textbf{Adaptador}\\SMA -- BNC};
+  \node[c,fill=celeste,minimum width=27mm] (k) at (60,0) {\textbf{Cable}\\BNC -- BNC};
+  \node[c,fill=crema,minimum width=23mm] (e) at (90,0) {\textbf{Adaptador}\\BNC -- SMA};
+  \node[c,fill=verdesuave,minimum width=18mm] (a) at (115.5,0) {\textbf{Antena}\\SMA};
+  \draw[line width=1.6pt] (r)--(d)--(k)--(e)--(a);
+  \node[anchor=west,font=\small] at (0,-13.5) {\textbf{B. Cable BNC--SMA}, con una pieza menos};
+  \node[c,fill=grisclaro,minimum width=14mm] (r) at (7,-22) {\textbf{Radio}\\SMA};
+  \node[c,fill=crema,minimum width=23mm] (d) at (30,-22) {\textbf{Adaptador}\\SMA -- BNC};
+  \node[c,fill=celeste,minimum width=53mm] (k) at (73,-22) {\textbf{Cable}\\BNC -- SMA};
+  \node[c,fill=verdesuave,minimum width=18mm] (a) at (115.5,-22) {\textbf{Antena}\\SMA};
+  \draw[line width=1.6pt] (r)--(d)--(k)--(a);
+  \node[font=\footnotesize\bfseries,rojo] at (44,-30) {se suelta aquí, en el BNC de la radio};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+\item \textbf{Cable}: RG-316 o RG-174, de 50 a 100\,cm, con \textbf{BNC macho} en el lado de la
+  radio. Mejor en codo, para que no sobresalga.
+\item \textbf{A}: cable BNC macho en las dos puntas; el adaptador de la antena, BNC hembra a SMA.
+\item \textbf{B}: la punta de la antena, \textbf{SMA macho} (para las de Baofeng y similares) o
+  \textbf{SMA hembra} (para las de Yaesu).
+\item Si tu antena ya es BNC macho, un cable \textbf{BNC macho -- BNC hembra} y nada más.
+\end{itemize}
+
+\tit{Montarlo en el chaleco}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{Fija a la hombrera la punta de la antena}, con una placa, una pinza o dos bridas.
+  La fuerza la aguanta el \textbf{soporte}, no el cable.
+\item \textbf{Pasa el cable} por dentro de la hombrera o bajo el MOLLE, sin curvas más cerradas
+  que una moneda de dos euros, y sujétalo cada 10 o 15\,cm.
+\item \textbf{Deja holgura} junto a la radio para sacarla y mirar la pantalla.
+\item \textbf{Pruébalo}: brazos arriba, encara con los dos hombros y túmbate.
+\end{enumerate}
+
+\tit{Quitar el cable en marcha}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{No transmitas} mientras cambias: sin antena puedes dañar la radio. Mejor, apágala.
+\item Empuja el BNC, gira un cuarto de vuelta a la izquierda y tira.
+\item Pon la antena corta, que llevas en un bolsillo \textbf{con su adaptador ya puesto}. Empuja
+  y gira a la derecha \textbf{hasta el clic}.
+\item Da un tirón suave y pide un \textit{radio check}.
+\end{enumerate}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Compruébalo:} compara el alcance con y sin cable, y mide la ROE si puedes
+(página~\pageref{pag:ajustar}). Si no mejora, suele ser el cable o una rosca floja. Tapa del barro
+el conector que quede al aire y usa antenas que se doblen con las ramas.
+\end{bloque}
+
+% ---------------------------------------------------------------- Antenas recomendadas
+\paginam{Qué antena poner}\label{pag:queantena}
+
+Para radios de 2\,m y 70\,cm con antena desmontable. No hay una mejor para todo: eliges entre
+\textbf{alcance y comodidad}.
+
+\begin{tabularx}{\linewidth}{|P{33mm}|P{16mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Antena} & \cab{Largo} & \cab{Cuándo} \\ \hline
+\textbf{La de serie} & 10--17\,cm & Para distancias cortas y para sitios cerrados. No estorba.
+  \\ \hline
+\textbf{Flexible corta} (Nagoya NA-701) & 20\,cm & La más equilibrada para llevarla en el
+  chaleco. \\ \hline
+\textbf{Flexible larga} (Nagoya NA-771) & 39\,cm & Mejora clara, sobre todo en 2\,m. Para la
+  hombrera o la mochila. \\ \hline
+\textbf{Varilla elástica} (Signal Stick) & 48\,cm & Ligera; se dobla y vuelve a su sitio. Se
+  vende \textbf{ya con BNC}. \\ \hline
+\textbf{De cinta plegable} (Abbree y similares) & 48\,cm o más & Se pliega para moverte y se
+  despliega para llamar. Pesa y tira del conector: mejor reubicada. \\ \hline
+\textbf{Telescópica} & Variable & Buen alcance \textbf{parado}. Se parte si corres con ella. \\
+\hline
+\end{tabularx}
+
+\tit{Según dónde la lleves}
+\begin{itemize}
+\item \textbf{En la radio, en el chaleco}: de serie o flexible corta. Una larga te da en la
+  cara y fuerza el conector.
+\item \textbf{En la hombrera, con cable}: flexible larga o varilla elástica.
+\item \textbf{En la mochila del radioperador}: plegable o varilla, con posibilidad de bajarla.
+\item \textbf{En un puesto fijo}: telescópica, o una antena de hilo colgada de un árbol.
+\end{itemize}
+
+\tit{Trucos}
+\begin{itemize}
+\item \textbf{Contrapeso} (\textit{rat tail}): un hilo de unos 49\,cm unido a la masa del
+  conector y colgando. Suele mejorar mucho una antena corta en 2\,m.
+\item \textbf{Cuidado con las copias}: hay muchas Nagoya falsas, y algunas funcionan peor que
+  la de serie. Compra en una tienda de radio y \textbf{mide la ROE} si puedes.
+\item \textbf{La silueta delata}: una antena larga señala al radioperador. Dóblala mientras no
+  la uses.
+\item \textbf{Banda correcta}: que ponga 144/430\,MHz. Las hay muy parecidas para otras
+  bandas.
+\end{itemize}
+
+\vfill
+\begin{bloque}[celeste]
+\textbf{¿SMA o BNC?} La antena SMA que ya tienes vale con un adaptador (página~\pageref{pag:bnc}). Si
+compras una nueva para usarla con BNC, pídela ya en BNC macho: una rosca menos que se afloja.
+\end{bloque}
+
+% ---------------------------------------------------------------- Pinganillos y PTT
+\paginab{Pinganillos y PTT}\label{pag:pinganillos}
+
+Con la radio en la mano no puedes sujetar la réplica, y con el altavoz al aire te oye todo el
+que esté cerca. Un \textbf{PTT} (botón de transmitir externo) y un \textbf{auricular}
+resuelven las dos cosas.
+
+\tit{Opciones sencillas}
+\begin{tabularx}{\linewidth}{|P{31mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Tipo} & \cab{A favor} & \cab{En contra} \\ \hline
+\textbf{Auricular de clip} con micro & Muy barato; suele venir con la radio. & Se cae, y el
+  micro capta mucho ruido. \\ \hline
+\textbf{Tubo acústico} (como el de los escoltas) & Barato, ligero y discreto. Oyes el entorno
+  con el otro oído. & El tubo se suelta; el micro va en la solapa. \\ \hline
+\textbf{Tubo con tapón moldeado} & Como el anterior, mucho más cómodo y firme. & Hay que
+  elegir talla y lado. \\ \hline
+\textbf{Laringófono} (micro de garganta) & Capta la voz por vibración: poco ruido, y puedes
+  hablar muy bajo. & Voz apagada; hay que ajustarlo bien al cuello. \\ \hline
+\textbf{Conducción ósea} & Deja los oídos libres. & Se oye peor con ruido. \\ \hline
+\textbf{Micro-altavoz de solapa} & Sin nada en la oreja; vale para todos. & Te oye también el
+  contrario. Bien para la base. \\ \hline
+\end{tabularx}
+
+\tit{El PTT}
+\begin{itemize}
+\item \textbf{Grande}, que se pulse con guantes, y \textbf{duro}, que no se active al
+  apoyarte.
+\item En el pecho o la hombrera, en el lado de la \textbf{mano que no dispara}.
+\item Los \textbf{dobles} manejan dos radios a la vez (página~\pageref{pag:dosradios}).
+\item Los hay de \textbf{dedo}, con un botón para el guardamanos, y por \textbf{Bluetooth} en
+  algunas radios. Con Bluetooth, vigila otra batería más.
+\end{itemize}
+
+\tit{Hablar con micro}
+\begin{itemize}
+\item Micro a dos dedos de la boca y a un lado, para que no recoja el aire al respirar.
+\item Voz normal: gritar satura el micro y se entiende peor. Con viento, funda de espuma.
+\end{itemize}
+
+\vfill
+\begin{bloque}[verdesuave]
+\textbf{Para empezar:} un tubo acústico con PTT y el conector de tu radio. Lleva otro de
+repuesto: es lo que antes se rompe.
+\end{bloque}
+
+% ---------------------------------------------------------------- Cascos
+\paginam{Cascos activos: Earmor y otros}\label{pag:cascos}
+
+Los cascos con \textbf{protección auditiva electrónica} amplifican los sonidos bajos (pasos,
+voces) y cortan los golpes fuertes. Con micro y PTT, son lo más cómodo para hablar por radio.
+
+\begin{tabularx}{\linewidth}{|P{33mm}|P{21mm}|P{17mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Modelo} & \cab{Precio} & \cab{¿Radio?} & \cab{Comentario} \\ \hline
+\textbf{Earmor M31} & Algo menos que el M32 & \cellcolor{no}No & Solo protección y escucha
+  del entorno. \\ \hline
+\textbf{Earmor M32} & 100--120\,€ & \cellcolor{si}Sí & Como el M31, con micro desmontable y
+  clavija para PTT. La mejor relación calidad-precio. \\ \hline
+\textbf{Earmor M32H} & 105--115\,€ & \cellcolor{si}Sí & El M32 para \textbf{raíles de casco},
+  sin diadema. \\ \hline
+\textbf{Howard Leight Impact Sport} & 95\,€ & \cellcolor{no}No & Ligero. Sin micro de
+  brazo. \\ \hline
+\textbf{Sordin Supreme Pro-X} & 235--310\,€ & \cellcolor{quiza}Según versión & Muy cómodo;
+  mira que sea la versión con comunicaciones. \\ \hline
+\textbf{3M Peltor ComTac XPI} & 470--550\,€ & \cellcolor{quiza}Según versión & Nivel profesional. \\ \hline
+\textbf{Réplicas} (Z-Tac y otras) & Baratas & \cellcolor{si}Sí & Estéticas: \textbf{no
+  cuentes con que protejan} el oído. \\ \hline
+\end{tabularx}
+
+\tit{Lo que hay que comprar}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={font=\footnotesize,align=center},
+  c/.style={draw=black,line width=0.8pt,minimum height=10mm,inner sep=1mm}]
+  \node[c,fill=celeste,minimum width=32mm] (h) at (16,0) {\textbf{Casco}\\Earmor M32};
+  \node[c,fill=crema,minimum width=42mm] (p) at (65,0) {\textbf{PTT con tu conector}\\M51 o M52, versión Kenwood};
+  \node[c,fill=grisclaro,minimum width=28mm] (r) at (113,0) {\textbf{Radio}\\Baofeng, RT24\ldots};
+  \draw[line width=1.6pt] (h)--(p) (p)--(r);
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+\item El \textbf{PTT se vende aparte}. El Earmor \textbf{M52} (unos 35\,€) añade un botón de
+  dedo; el \textbf{M51} es el sencillo.
+\item Hay una versión para cada radio: \textbf{Kenwood} vale para Baofeng, Quansheng y casi
+  todas las chinas. Midland y Motorola llevan otra.
+\item \textbf{No mezcles marcas}: la clavija «NATO» (TP-120) encaja en todos, pero el micro
+  puede no funcionar. El M32 no es compatible con los PTT de Z-Tac.
+\end{itemize}
+
+\begin{bloque}[rojoclaro]
+\textbf{Gafas y máscara primero:} comprueba que siguen sellando con el casco puesto. Un hueco
+por la patilla es un riesgo para los ojos.
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{En partida:} pilas de repuesto, apágalos al comer, y volumen del entorno bajo si hay
+petardos. En verano dan calor: pruébalos antes un par de horas.
+\end{bloque}
+
+% ---------------------------------------------------------------- Conectores y cables
+\paginab{Conectores y cables}\label{pag:conectores}
+
+\tit{Conectores}
+Cada marca usa su conector, y uno que encaja no tiene por qué funcionar. Antes de
+comprar, mira cuál lleva tu radio:
+
+\begin{tabularx}{\linewidth}{|P{30mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Conector} & \cab{Dónde se ve} \\ \hline
+\textbf{Kenwood de 2 clavijas} (K1) & Baofeng, Kenwood, Retevis y muchas PMR asiáticas.
+  El más común: hay accesorios de todo tipo. \\ \hline
+\textbf{Midland de 2 clavijas} & Muchas Midland. Parece un K1 pero no es igual: busca
+  accesorios específicos. \\ \hline
+\textbf{Jack de 2,5\,mm} (1 clavija) & Muchas Motorola de consumo y otras PMR
+  sencillas. \\ \hline
+\textbf{Conector multipin} & Radios profesionales y Baofeng impermeables (UV-9R y parecidas),
+  cada una con el suyo. Menos oferta y más caros. \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Con cascos electrónicos o PTT de calidad, compra el \textbf{cable adaptador} para tu
+radio concreta. Si el equipo usa el mismo modelo, podéis compartir repuestos.
+
+\tit{Cables y PTT}
+\begin{itemize}
+\item Pasa el cable por dentro del chaleco y sujétalo con bridas o velcro: un cable
+  colgando se engancha en las ramas.
+\item Deja algo de holgura en el cuello para poder girar la cabeza.
+\item Asegura la radio con una \textbf{cuerda o un mosquetón}: las radios se pierden al
+  arrastrarse.
+\end{itemize}
+
+\begin{bloque}[verdesuave]
+\textbf{Prueba de montaje:} con el equipo puesto, túmbate, arrástrate, arrodíllate y
+cambia de hombro la réplica. Si el PTT se pulsa solo, el cable tira o la radio cambia
+de canal, corrígelo antes de la partida.
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Kit mínimo recomendado:} radio PMR446 con toma de auricular, auricular con PTT,
+pilas de repuesto y una bolsa estanca. Con eso ya puedes hacer todo lo de esta guía.
+\end{bloque}

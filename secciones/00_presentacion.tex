@@ -1,0 +1,101 @@
+% =====================================================================
+%  Presentacion: para que sirve la guia, como leerla, contenido
+% =====================================================================
+
+% ---------------------------------------------------------------- p. 2
+\pagina{Sobre esta guía}
+
+Esta guía reúne lo necesario para que un equipo de airsoft se comunique bien por radio:
+qué radio usar, cómo configurarla, cómo hablar, qué mensajes enviar y cómo organizar
+los canales de una partida. Empieza desde cero y llega hasta un nivel medio-avanzado,
+útil en partidas largas o milsim con mando y varias escuadras.
+
+\tit{Cómo leerla}
+Cada página lleva una etiqueta arriba a la derecha:
+
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\etiqb & Lo imprescindible. Si solo vas a leer una parte, que sea esta. \\[1mm]
+\etiqm & Para jefes de escuadra, radioperadores y equipos que ya dominan lo básico. \\[1mm]
+\etiqa & Para el mando, los radioperadores y quien quiera exprimir su equipo. \\
+\end{tabularx}
+
+Al final hay \textbf{fichas para rellenar} (plan de comunicaciones, indicativos,
+registro de mensajes, cuadro de señales) y tres \textbf{chuletas} para llevar en el chaleco. Si no
+conoces una palabra, búscala en el \textbf{glosario} (página~\pageref{pag:glosario}).
+
+\begin{bloque}[rojoclaro]
+\textbf{Sobre la ley.} En España, cualquiera puede usar sin licencia una radio
+\textbf{PMR446 homologada}. Muchas radios baratas que se ven en los campos (Baofeng y
+similares) \textbf{no} son legales en esos canales, y en otras frecuencias exigen
+licencia de radioaficionado. La página~\pageref{pag:baofeng} lo explica. Esta guía no
+es asesoramiento legal: ante la duda, consulta la normativa vigente.
+\end{bloque}
+
+\begin{bloque}[celeste]
+\textbf{Seguridad real antes que el juego.} Ninguna regla de esta guía está por encima
+de las normas de seguridad del campo y del organizador. Ante una lesión o un peligro
+real se para el juego (página~\pageref{pag:bajas}).
+\end{bloque}
+
+\tit{Imprimir}
+La guía está pensada en \textbf{A5}. Para hacer un cuadernillo, imprime el archivo
+\textit{cuadernillo} en A4 a doble cara, volteando por el borde corto, dobla las hojas
+por la mitad y grapa por el lomo. Una funda de plástico o una plastificadora para las
+chuletas ayudan mucho con la lluvia y el barro. Las fichas y chuletas están también
+\textbf{sueltas}, en A5 y en A6 (página~\pageref{sec:fichas}).
+
+\tit{Versión y licencia}
+\version, \fechaedicion. \creditoadaptacion. Se comparte con licencia
+CC BY-NC-SA 4.0: puedes copiarla y adaptarla sin fines comerciales, citando la fuente y
+con la misma licencia. Las correcciones y sugerencias son bienvenidas.
+
+% ---------------------------------------------------------------- p. 3
+\pagina{Contenido}
+
+\newcommand{\entrada}[3]{% #1 numero, #2 titulo, #3 etiqueta
+  {\impactfont\fontsize{13.5}{15}\selectfont #1\quad #2}\dotfill
+  {\impactfont\fontsize{13.5}{15}\selectfont\pageref{#3}}\par\vspace{0.2mm}}
+\newcommand{\subentrada}[1]{{\leftskip=7mm\rightskip=0pt plus 1fil\noindent\small #1\par}}
+
+\vspace{2mm}
+\entrada{1}{Por qué comunicar}{sec:porque}
+\subentrada{Las tres reglas · Qué se comunica en partida}
+\vspace{1.2mm}
+\entrada{2}{La radio}{sec:radio}
+\subentrada{PMR446 · Subtonos · Ajustes · Paso a paso · Alcance · Pilas · Baofeng y la ley · Licencia · CHIRP ·
+Manejo de la Baofeng ·
+Comparativa de sistemas · Qué radio elijo · Modelos y precios · Firmwares}
+\vspace{1.2mm}
+\entrada{3}{Montaje y accesorios}{sec:accesorios}
+\subentrada{Dónde llevar la radio · Fundas · BNC en la radio · Antena en la hombrera · Qué antena poner ·
+Pinganillos y PTT · Cascos activos · Conectores}
+\vspace{1.2mm}
+\entrada{4}{Cómo hablar}{sec:hablar}
+\subentrada{Antes de pulsar · Estructura de una llamada · Prowords · Códigos Q ·
+Alfabeto · Indicativos · Direcciones · Mapa y rumbo}
+\vspace{1.2mm}
+\entrada{5}{Mensajes tipo}{sec:mensajes}
+\subentrada{Contacto · Informe SALUTE · Estado · Bajas · Órdenes · Palabras clave}
+\vspace{1.2mm}
+\entrada{6}{Organizar la partida}{sec:organizar}
+\subentrada{Plan de canales · Estructura de la red · Plan PACE · Señales de mano ·
+Sin radio · Briefing · Averías en partida}
+\vspace{1.2mm}
+\entrada{7}{Nivel medio}{sec:medio}
+\subentrada{Terreno · Relé · Escucha enemiga · Códigos sencillos · Interferencias ·
+Dos radios · Meshtastic (qué es, dispositivos, primeros pasos, configuración)}
+\vspace{1.2mm}
+\entrada{8}{Mando y nivel avanzado}{sec:avanzado}
+\subentrada{Dirigir la red · Parte de situación · Cuadro de señales · Escuchar al contrario ·
+Localizar una emisora · Control de emisiones · Números del alcance · Antenas y ajuste · DMR ·
+ATAK · Caso práctico · Entrenar}
+\vspace{1.2mm}
+\entrada{9}{Fichas, chuletas y glosario}{sec:fichas}
+\subentrada{Plan de comunicaciones · PACE · Indicativos · Registro · Cuadro de señales · Chuletas · Glosario}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Si solo tienes diez minutos:} lee «Las tres reglas» (p.~\pageref{pag:reglas}),
+«Estructura de una llamada» (p.~\pageref{pag:llamada}) y «Contacto»
+(p.~\pageref{sec:mensajes}). Con eso ya hablarás mejor que la mitad del campo.
+\end{bloque}

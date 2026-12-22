@@ -1,0 +1,372 @@
+% !TEX program = xelatex
+% Fichas y chuletas en A6: ocho caras, pensadas a este tamano (no son las A5 reducidas).
+% 1-2 jugador, 3-4 escuadra, 5-6 jefe, 7-8 radioperador.
+\def\camuflaje{multicam}
+\input{airsoft_estilo}
+\geometry{paperwidth=105mm,paperheight=148.5mm,top=5mm,bottom=5.5mm,left=5.5mm,right=5.5mm,
+  headheight=0pt,headsep=0pt,footskip=0pt}
+\hypersetup{pdftitle={Comunicaciones tácticas - fichas A6}}
+\renewcommand\normalsize{\fontsize{8.3}{9.1}\selectfont}
+\renewcommand\small{\fontsize{7.8}{8.5}\selectfont}
+\renewcommand\footnotesize{\fontsize{7}{7.7}\selectfont}
+\setlength{\grosor}{0.8pt}
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\tit}[1]{\par\addvspace{1.1mm}{\impactfont\fontsize{10}{10.6}\selectfont #1\par}\nopagebreak\vspace{0.2mm}}
+\newcommand{\quien}[1]{{\setlength{\fboxsep}{1.5pt}\setlength{\fboxrule}{\grosor}%
+  \fcolorbox{black}{grisclaro}{\impactfont\fontsize{7.5}{7.5}\selectfont #1}}}
+\newcommand{\ttA}[1]{\clearpage\normalsize\global\mostrarnumfalse\phantomsection
+  \addcontentsline{toc}{section}{#1}\noindent{\titfont\fontsize{16}{16}\selectfont #1}\hfill}
+\newcommand{\tarjeta}[2]{\ttA{#1}\raisebox{0.6mm}{\quien{#2}}\par\vspace{0.5mm}}
+\newcommand{\tarjetasen}[1]{\ttA{#1}\avisosensible{30mm}{\fontsize{6.4}{7}\selectfont}\par\vspace{0.6mm}}
+\newcommand{\fila}[1]{\rule[-1.9mm]{0pt}{5.6mm}#1}
+\newcommand{\cl}[2]{\cellcolor{#1}\fila{\textbf{#2}}}
+\begin{document}
+
+% ---------------------------------------------------------------- 1 Mis redes
+\tarjetasen{Mis redes}
+\begin{tabularx}{\linewidth}{|P{15mm}|L|P{13mm}|L|}
+\hline
+\cl{grisclaro}{Indicativo} & & \cl{grisclaro}{Partida} & \\ \hline
+\cl{grisclaro}{Escuadra} & & \cl{grisclaro}{Fecha} & \\ \hline
+\end{tabularx}
+\tit{Canales}
+\begin{tabularx}{\linewidth}{|P{18mm}|>{\centering\arraybackslash}m{10mm}|>{\centering\arraybackslash}m{10mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Red} & \cab{Canal} & \cab{Tono} & \cab{Quién escucha} \\ \hline
+\cl{amarillo}{Mando} & & & \\ \hline
+\cl{celeste}{Mi escuadra} & & & \\ \hline
+\cl{verdesuave}{} & & & \\ \hline
+\cl{grisclaro}{Alternativo} & & & \\ \hline
+\cl{rojoclaro}{Organización} & & & \\ \hline
+\end{tabularx}
+\tit{Palabras clave}
+\begin{tabularx}{\linewidth}{|P{17mm}|L|P{17mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Palabra} & \cab{Significado} & \cab{Palabra} & \cab{Significado} \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\end{tabularx}
+\tit{Puntos de referencia}
+\begin{tabularx}{\linewidth}{|P{17mm}|L|P{17mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Nombre} & \cab{Dónde} & \cab{Nombre} & \cab{Dónde} \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\end{tabularx}
+
+% ---------------------------------------------------------------- 2 Hablar
+\tarjeta{Hablar}{JUGADOR}
+\begin{bloque}[celeste]
+\centering{\impactfont\fontsize{10.5}{12}\selectfont [A QUIÉN] aquí [QUIÉN], [MENSAJE], cambio.}\par
+Escucha · piensa · pulsa y espera 1\,s · habla · suelta.
+\end{bloque}
+\begin{minipage}[t]{0.49\linewidth}
+\begin{tabularx}{\linewidth}[t]{|P{15mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Palabra} & \cab{Significa} \\ \hline
+Cambio & Espero respuesta \\ \hline
+Corto & Fin, sin respuesta \\ \hline
+Adelante & Da tu mensaje \\ \hline
+Recibido & Entendido \\ \hline
+Ejecuto & Lo hago \\ \hline
+Repita & No entiendo \\ \hline
+Espere & Un momento \\ \hline
+Corrección & Me equivoqué \\ \hline
+Interrumpo & Urgente: callad \\ \hline
+Correcto & Sí, es así \\ \hline
+No + motivo & No \\ \hline
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\begin{tabularx}{\linewidth}[t]{|P{9mm}|L|}
+\hline
+\rowcolor{grisclaro}\multicolumn{2}{|l|}{\cab{Estado (MBBA)}} \\ \hline
+\cellcolor{si}Verde & Más de 2/3 \\ \hline
+\cellcolor{quiza}Ámbar & 1/3 a 2/3 \\ \hline
+\cellcolor{no}Rojo & Menos de 1/3 \\ \hline
+\cellcolor{black}\textcolor{white}{Negro} & Agotado \\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{5mm}|L|}
+\hline
+\rowcolor{grisclaro}\multicolumn{2}{|l|}{\cab{SALUTE}} \\ \hline
+S & Tamaño (cuántos) \\ \hline
+A & Actividad \\ \hline
+L & Lugar \\ \hline
+U & Unidad (brazalete) \\ \hline
+T & Tiempo (cuándo) \\ \hline
+E & Equipo (armas) \\ \hline
+\end{tabularx}
+\end{minipage}
+
+\vfill
+\begin{bloque}[naranjaclaro]
+\textbf{CONTACTO:} «¡Contacto! A las dos, cincuenta metros, tres tras el muro.»
+\end{bloque}
+\begin{bloque}[amarilloclaro]
+\textbf{ORDEN:} quién · qué · dónde · cuándo. Se repite en resumen y «ejecuto».
+\end{bloque}
+\begin{bloque}[verdesuave]
+\textbf{POSICIÓN:} «Martillo, aquí Alfa 6, en el Depósito, cuatro, verde.»
+\end{bloque}
+\begin{bloque}[naranjaclaro]
+\textbf{BAJA:} «Baja, en [dónde].» Y nada más: \textbf{los muertos no hablan}.
+\end{bloque}
+\begin{bloque}[rojoclaro]
+\textbf{EMERGENCIA REAL:} alto el fuego a voz, «¡Emergencia real!», dónde, qué pasa y qué
+necesitas. \textbf{112} si es grave.
+\end{bloque}
+
+% ---------------------------------------------------------------- 3 PACE
+\tarjetasen{PACE y seguridad}
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{5mm}|P{17mm}|L|}
+\hline
+\rowcolor{grisclaro}\multicolumn{2}{|l|}{\cab{Nivel}} & \cab{Medio y cuándo se pasa al siguiente} \\ \hline
+\cellcolor{si}\textbf{P} & \textbf{Principal} & \hueco{9mm} \\ \hline
+\cellcolor{quiza}\textbf{A} & \textbf{Alternativo} & \hueco{9mm} \\ \hline
+\cellcolor{naranjaclaro}\textbf{C} & \textbf{Contingencia} & \hueco{9mm} \\ \hline
+\cellcolor{no}\textbf{E} & \textbf{Emergencia} & \hueco{9mm} \\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\begin{tabularx}{\linewidth}{|P{31mm}|L|}
+\hline
+\cl{grisclaro}{Punto de reunión} & \\ \hline
+\cl{grisclaro}{Vuelta al canal principal} & \\ \hline
+\cl{grisclaro}{Sustituto del jefe} & \\ \hline
+\end{tabularx}
+\tit{Silbato y luz}
+\begin{tabularx}{\linewidth}{|P{14mm}|L|P{14mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Señal} & \cab{Significado} & \cab{Señal} & \cab{Significado} \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\end{tabularx}
+\vfill
+\tit{Seguridad real (esto sí lo sabe todo el mundo)}
+\begin{bloque}[rojoclaro]
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\linewidth}{@{}m{31mm}L@{}}
+\textbf{Orden de alto el fuego} & \dotfill \\
+\textbf{Canal de la organización} & \dotfill \\
+\textbf{Teléfono del organizador} & \dotfill \\
+\textbf{Botiquín (dónde)} & \dotfill \\
+\textbf{Dirección del campo} & \dotfill \\
+\textbf{Hospital más cercano} & \dotfill \\
+\textbf{Emergencias} & \textbf{112} \\
+\end{tabularx}
+\end{bloque}
+
+% ---------------------------------------------------------------- 4 Alfabeto y canales
+\tarjeta{Alfabeto y canales}{TODOS}
+\begin{tabularx}{\linewidth}{|*{3}{>{\centering\arraybackslash}m{5mm}|L|}}
+\hline
+\rowcolor{grisclaro}\multicolumn{6}{|l|}{\cab{Alfabeto OTAN}} \\ \hline
+\textbf{A} & Alfa & \textbf{J} & Juliett & \textbf{S} & Sierra \\ \hline
+\textbf{B} & Bravo & \textbf{K} & Kilo & \textbf{T} & Tango \\ \hline
+\textbf{C} & Charlie & \textbf{L} & Lima & \textbf{U} & Uniform \\ \hline
+\textbf{D} & Delta & \textbf{M} & Mike & \textbf{V} & Victor \\ \hline
+\textbf{E} & Echo & \textbf{N} & November & \textbf{W} & Whiskey \\ \hline
+\textbf{F} & Foxtrot & \textbf{O} & Oscar & \textbf{X} & X-ray \\ \hline
+\textbf{G} & Golf & \textbf{P} & Papa & \textbf{Y} & Yankee \\ \hline
+\textbf{H} & Hotel & \textbf{Q} & Quebec & \textbf{Z} & Zulu \\ \hline
+\textbf{I} & India & \textbf{R} & Romeo &  &  \\ \hline
+\end{tabularx}
+
+\vspace{1.8mm}
+\begin{tabularx}{\linewidth}{|*{4}{>{\centering\arraybackslash}m{5mm}|L|}}
+\hline
+\rowcolor{grisclaro}\multicolumn{8}{|l|}{\cab{Canales PMR446 (MHz)}} \\ \hline
+\textbf{1} & 446,00625 & \textbf{5} & 446,05625 & \textbf{9} & 446,10625 & \textbf{13} & 446,15625 \\ \hline
+\textbf{2} & 446,01875 & \textbf{6} & 446,06875 & \textbf{10} & 446,11875 & \textbf{14} & 446,16875 \\ \hline
+\textbf{3} & 446,03125 & \textbf{7} & 446,08125 & \textbf{11} & 446,13125 & \textbf{15} & 446,18125 \\ \hline
+\textbf{4} & 446,04375 & \textbf{8} & 446,09375 & \textbf{12} & 446,14375 & \textbf{16} & 446,19375 \\ \hline
+\end{tabularx}
+
+\vspace{1.8mm}
+\begin{tabularx}{\linewidth}{|*{5}{>{\centering\arraybackslash}m{5mm}|L|}}
+\hline
+\rowcolor{grisclaro}\multicolumn{10}{|l|}{\cab{Subtonos CTCSS (Hz)}} \\ \hline
+\textbf{1} & 67,0 & \textbf{9} & 91,5 & \textbf{17} & 118,8 & \textbf{25} & 156,7 & \textbf{33} & 210,7 \\ \hline
+\textbf{2} & 71,9 & \textbf{10} & 94,8 & \textbf{18} & 123,0 & \textbf{26} & 162,2 & \textbf{34} & 218,1 \\ \hline
+\textbf{3} & 74,4 & \textbf{11} & 97,4 & \textbf{19} & 127,3 & \textbf{27} & 167,9 & \textbf{35} & 225,7 \\ \hline
+\textbf{4} & 77,0 & \textbf{12} & 100,0 & \textbf{20} & 131,8 & \textbf{28} & 173,8 & \textbf{36} & 233,6 \\ \hline
+\textbf{5} & 79,7 & \textbf{13} & 103,5 & \textbf{21} & 136,5 & \textbf{29} & 179,9 & \textbf{37} & 241,8 \\ \hline
+\textbf{6} & 82,5 & \textbf{14} & 107,2 & \textbf{22} & 141,3 & \textbf{30} & 186,2 & \textbf{38} & 250,3 \\ \hline
+\textbf{7} & 85,4 & \textbf{15} & 110,9 & \textbf{23} & 146,2 & \textbf{31} & 192,8 &  &  \\ \hline
+\textbf{8} & 88,5 & \textbf{16} & 114,8 & \textbf{24} & 151,4 & \textbf{32} & 203,5 &  &  \\ \hline
+\end{tabularx}
+
+\vfill
+{\footnotesize Es la numeración más común; algunas marcas usan otra. Si no coincide, guíate por
+los hercios.\par}
+\begin{bloque}[verdesuave]
+\textbf{Ajustes:} VOX, roger beep y tonos de teclas apagados · teclado bloqueado · antena
+vertical · pilas de repuesto.
+\end{bloque}
+
+% ---------------------------------------------------------------- 5 Cuadro de senales
+\tarjetasen{Cuadro de señales}
+\begin{tabularx}{\linewidth}{|P{18mm}|*{4}{>{\centering\arraybackslash}X|}}
+\hline
+\rowcolor{grisclaro}\cab{Franja} & \cellcolor{amarillo}\cab{Mando} & \cellcolor{celeste} &
+  \cellcolor{verdesuave} & \cellcolor{equiporosa} \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\rowcolor{rojoclaro}\fila{\textbf{Alternativo}} & & & & \\ \hline
+\end{tabularx}
+
+\vspace{0.6mm}
+{\footnotesize Canal / subtono en cada casilla. Escribe el nombre de cada escuadra arriba.\par}
+\tit{Autenticación (tacha cada pareja al usarla)}
+\begin{tabularx}{\linewidth}{|L|L||L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Reto} & \cab{Respuesta} & \cab{Reto} & \cab{Respuesta} \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\end{tabularx}
+\tit{Quién dirige y quién releva}
+\begin{tabularx}{\linewidth}{|P{25mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Puesto} & \cab{Titular} & \cab{Relevo} \\ \hline
+\fila{Red de mando} & & \\ \hline
+\fila{Escuadra 1} & & \\ \hline
+\fila{Escuadra 2} & & \\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\begin{tabularx}{\linewidth}{|P{32mm}|L|}
+\hline
+\cl{grisclaro}{Clave de números} & \\ \hline
+\cl{grisclaro}{Desplazar cuadrícula} & \\ \hline
+\cl{grisclaro}{Horas de parte} & \\ \hline
+\end{tabularx}
+
+% ---------------------------------------------------------------- 6 Indicativos
+\tarjetasen{Indicativos}
+\begin{tabularx}{\linewidth}{|P{17mm}|P{17mm}|L|>{\centering\arraybackslash}m{8mm}|>{\centering\arraybackslash}m{8mm}|}
+\hline
+\rowcolor{grisclaro}\cab{Indicativo} & \cab{Puesto} & \cab{Notas} & \cab{Red} & \cab{OK} \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\fila{} & & & & \\ \hline
+\end{tabularx}
+
+\vfill
+{\footnotesize \textbf{Red:} M = mando, A, B\ldots{} \textbf{OK:} ha contestado en la comprobación
+de radio. Sin nombres reales.\par}
+
+% ---------------------------------------------------------------- 7 Mando
+\tarjeta{Mando y radioperador}{MANDO}
+\begin{bloque}[amarilloclaro]
+\textbf{ABRIR RED:} «A todos, aquí Martillo, abro red, comprobación, cambio.»\par
+\textbf{ORDENAR:} «Red dirigida.» · «Bravo 6, adelante. Alfa 6, espere.»\par
+\textbf{RELEVAR:} «A todos, aquí Alfa 6, asumo la red.»
+\end{bloque}
+\begin{minipage}[t]{0.49\linewidth}
+\begin{tabularx}{\linewidth}[t]{|>{\centering\arraybackslash}m{5mm}|L|}
+\hline
+\rowcolor{grisclaro}\multicolumn{2}{|l|}{\cab{Parte (SITREP)}} \\ \hline
+1 & Posición \\ \hline
+2 & Enemigo \\ \hline
+3 & Estado propio \\ \hline
+4 & Qué hago \\ \hline
+5 & Qué necesito \\ \hline
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\begin{tabularx}{\linewidth}[t]{|>{\centering\arraybackslash}m{5mm}|L|}
+\hline
+\rowcolor{grisclaro}\multicolumn{2}{|l|}{\cab{Orden de cambio}} \\ \hline
+1 & Qué ha pasado \\ \hline
+2 & Qué cambia \\ \hline
+3 & Quién hace qué \\ \hline
+4 & Cuándo \\ \hline
+5 & Qué sigue igual \\ \hline
+\end{tabularx}
+\end{minipage}
+\tit{Prioridad para dar paso}
+\begin{tabularx}{\linewidth}{|*{6}{>{\centering\arraybackslash}X|}}
+\hline
+\cellcolor{rojo}\color{white}\textbf{1} & \cellcolor{naranja}\textbf{2} &
+\cellcolor{amarillo}\textbf{3} & \cellcolor{verdesuave}\textbf{4} &
+\cellcolor{celeste}\textbf{5} & \cellcolor{grisclaro}\textbf{6} \\ \hline
+\footnotesize Seguridad & \footnotesize Contacto & \footnotesize Órdenes & \footnotesize Peticiones &
+\footnotesize Estado & \footnotesize Otros \\ \hline
+\end{tabularx}
+\tit{Control de emisiones}
+\begin{tabularx}{\linewidth}{|P{20mm}|L|}
+\hline
+\cellcolor{si}\textbf{1. Libre} & Uso normal \\ \hline
+\cellcolor{quiza}\textbf{2. Reducido} & Solo jefes, menos de 5\,s, potencia baja \\ \hline
+\cellcolor{naranjaclaro}\textbf{3. Escucha} & Solo contacto o palabra clave \\ \hline
+\cellcolor{no}\textbf{4. Apagado} & Nada emite: radios, nodos ni móviles \\ \hline
+\end{tabularx}
+\tit{Si no contestan}
+\begin{enumerate}[leftmargin=4mm]
+\item Repite una vez. Comprueba canal, subtono y volumen.
+\item Muévete unos metros o sube. Pide un \textbf{relé}.
+\item Canal \textbf{alternativo}, según el PACE.
+\item Enlace a pie o punto de reunión.
+\end{enumerate}
+\vfill
+\begin{bloque}[rosa]
+\textbf{Si se pierde una ficha rellena:} palabra clave, todos al alternativo, y dad por conocidas
+las claves y los puntos de reunión.
+\end{bloque}
+
+% ---------------------------------------------------------------- 8 Registro
+\tarjetasen{Registro de mensajes}
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{9mm}|P{12mm}|P{12mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Hora} & \cab{De} & \cab{Para} & \cab{Mensaje} \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\fila{} & & & \\ \hline
+\end{tabularx}
+\end{document}

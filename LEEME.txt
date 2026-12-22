@@ -1,0 +1,28 @@
+COMUNICACIONES TACTICAS: COMO NO MORIR EN EL INTENTO (A5)
+=======================================================
+
+Compilar (XeLaTeX, dos pasadas para que salgan bien los numeros de pagina):
+  ComunicacionesTacticas_boscoso.tex    portada boscoso
+  ComunicacionesTacticas_desierto.tex   portada desierto
+  ComunicacionesTacticas_urbano.tex     portada urbano
+  ComunicacionesTacticas_multicam.tex   portada multicam
+Cuadernillo A4 (pdfLaTeX), con el PDF de la edicion elegida en la misma carpeta:
+  ComunicacionesTacticas_cuadernillo.tex  (el camuflaje se elige dentro del archivo)
+Fichas sueltas:
+  ComunicacionesTacticas_fichas_A6_paginas.tex  (XeLaTeX) las 8 caras en A6
+  ComunicacionesTacticas_fichas_A6.tex          (pdfLaTeX) las coloca en un A4 a doble cara
+  ComunicacionesTacticas_fichas_A5.tex          (pdfLaTeX) saca las fichas del PDF multicam
+
+Estructura
+  airsoft_estilo.tex     estilo (mismo que GhostNet A5, texto algo mas grande)
+                         Titulo, version, subtitulo y autor: \titulo, \version,
+                         \subtitulo, \nivelguia, \usuariogithub (arriba del todo)
+  airsoft_contenido.tex  orden de las secciones
+  secciones/             el texto, una pagina por bloque "% ----"
+    \paginab{...}  pagina de nivel BASICO   \paginam{...}  pagina de nivel MEDIO
+    \paginaa{...}  pagina de nivel AVANZADO
+  portadas/              camuflajes (boscoso, desierto, urbano, multicam)
+  fuentes/               fuentes originales (uso personal, NO publicar)
+  pdf/                   PDF ya compilados
+
+Si una pagina se pasa de largo, pon \compacto justo despues de \paginab{}/\paginam{}.

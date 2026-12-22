@@ -1,0 +1,20 @@
+% !TEX program = pdflatex
+% Ocho caras A6 en un A4 vertical, a doble cara volteando por el borde LARGO.
+% Cortada en cuatro da cuatro tarjetas (1-2, 3-4, 5-6, 7-8); doblada dos veces
+% y con el pliegue de arriba cortado, un librito en orden.
+% Necesita ComunicacionesTacticas_fichas_A6_paginas.pdf en la misma carpeta.
+\documentclass{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{graphicx,tikz,hyperref}
+\hypersetup{pdftitle={Comunicaciones tácticas - fichas A6},pdfauthor={@sqtactical}}
+\pagestyle{empty}
+\newcommand{\pieza}[4]{\node[inner sep=0pt,anchor=south west] at (#1,#2)
+  {\includegraphics[page=#3,width=105mm,height=148.5mm,angle=#4]{ComunicacionesTacticas_fichas_A6_paginas.pdf}};}
+\newcommand{\cara}[4]{\clearpage\null\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm,
+  shift={(current page.south west)}]
+  \pieza{0}{148.5}{#1}{180}\pieza{105}{148.5}{#2}{180}\pieza{0}{0}{#3}{0}\pieza{105}{0}{#4}{0}
+  \end{tikzpicture}}
+\begin{document}
+\cara{5}{4}{8}{1}
+\cara{3}{6}{2}{7}
+\end{document}

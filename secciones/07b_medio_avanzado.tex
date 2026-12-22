@@ -1,0 +1,295 @@
+% =====================================================================
+%  7 (cont.). Interferencias, dos radios, Meshtastic
+% =====================================================================
+
+% ---------------------------------------------------------------- Interferencias
+\paginam{Interferencias y canales llenos}
+
+En un evento grande puede haber cientos de jugadores para 16 canales. Es normal oír a
+otros grupos, que alguien os pise o que un canal se vuelva inservible.
+
+\tit{Síntomas y causas}
+\begin{tabularx}{\linewidth}{|P{33mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Lo que oyes} & \cab{Causa probable} \\ \hline
+Voces de otro grupo & Mismo canal y subtono, o alguien con el subtono apagado. \\
+\hline
+Pitido agudo o voces mezcladas & Dos radios transmiten a la vez (os habéis
+  «pisado»). \\ \hline
+Ruido continuo o respiración & PTT atascado o VOX activado en alguna radio. \\ \hline
+Se enciende el piloto de recepción, pero no oyes nada & Otro grupo transmite en tu canal
+  con otro subtono: el canal está ocupado. \\ \hline
+Te oyen entrecortado & Estás al límite del alcance, o tu antena está tapada. \\ \hline
+\end{tabularx}
+
+\tit{Qué hacer}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{Comprueba lo tuyo}: canal, subtono, VOX y que tu PTT no esté pulsado.
+\item \textbf{Pulsa Monitor} para ver si hay alguien más en el canal.
+\item Si es un grupo amigo, \textbf{coordinad}: «Grupo en canal 5, aquí Alfa 6, estáis
+  en nuestro canal, ¿podéis cambiar?». Con educación, suele funcionar.
+\item Si no se arregla, \textbf{pasad al canal alternativo} con la palabra clave del
+  PACE.
+\item En eventos grandes, \textbf{pedid canal a la organización} antes de empezar:
+  muchos reparten canales por bando o por equipo.
+\end{enumerate}
+
+\tit{Doble transmisión}
+Cuando dos personas transmiten a la vez, ninguna se entera: mientras pulsas no oyes.
+Quien escucha oye un pitido o una mezcla incomprensible. Si sospechas que te han
+pisado, \textbf{no repitas enseguida}: espera unos segundos. El jefe de red decide quién
+habla: «Pisados. Alfa 2, adelante».
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Un canal limpio se cuida:} cuanta más disciplina tiene un equipo, menos le
+afectan las interferencias, porque cada mensaje es corto y nadie habla de más.
+\end{bloque}
+
+% ---------------------------------------------------------------- Dos radios
+\paginam{Dos radios y radioperador}\label{pag:dosradios}
+
+Un jefe de escuadra necesita oír a la vez a su escuadra y al mando. Hay tres formas de
+hacerlo:
+
+\begin{tabularx}{\linewidth}{|P{22mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Forma} & \cab{A favor} & \cab{En contra} \\ \hline
+\textbf{Doble escucha} (\textit{dual watch}) & Una sola radio. Barato. & Mientras oyes
+  un canal no oyes el otro; transmites en el que esté seleccionado (ojo con
+  equivocarte). \\ \hline
+\textbf{Dos radios y PTT doble} & Oyes los dos canales siempre; un botón por red, sin
+  equivocarte. & Más peso, cables y pilas. Hay que distinguir de qué radio viene cada
+  voz. \\ \hline
+\textbf{Radioperador} & El jefe solo atiende a su escuadra; otro jugador lleva la red
+  de mando y le pasa lo importante. & Un jugador menos disparando; el radioperador
+  tiene que estar siempre junto al jefe. \\ \hline
+\end{tabularx}
+
+\tit{Con dos radios}
+\begin{itemize}
+\item \textbf{Un oído para cada red}: la red de mando en un auricular y la de escuadra
+  en el otro, o cascos con dos entradas.
+\item \textbf{Radios distintas} (color, cinta, forma) para no confundirlas al tacto.
+\item El \textbf{PTT de la red de mando} en el lado en que menos se pulse sin querer.
+\item \textbf{Volumen} algo más alto en la red que más importe en cada momento.
+\end{itemize}
+
+\tit{Dos radios juntas se molestan}
+Cuando una transmite, la otra, a un palmo, se queda \textbf{sorda} o hace ruido, aunque esté en
+otro canal. No es una avería. Para reducirlo:
+\begin{itemize}
+\item \textbf{Sepáralas}: una a cada lado del cuerpo, o una delante y otra en la mochila.
+\item \textbf{Potencia baja} en las dos y canales alejados entre sí.
+\item Mejor todavía, \textbf{bandas distintas}: por ejemplo, PMR446 y 2\,m (con licencia).
+\item Cuenta con ello: después de hablar por una, \textbf{pregunta} por la otra si has perdido
+  algo.
+\end{itemize}
+
+\tit{El radioperador}
+En equipos grandes, el jefe lleva un \textbf{radioperador} (\textit{RTO} en inglés):
+\begin{itemize}
+\item Escucha la red de mando y \textbf{resume} al jefe: «Mando dice que Bravo está en
+  el Puente y que esperemos».
+\item Transmite por el jefe lo que este le dicte.
+\item Lleva el \textbf{registro de mensajes} (página~\pageref{pag:registro}) y las
+  fichas.
+\item Lleva pilas de repuesto para toda la escuadra.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Ensayadlo:} oír dos redes a la vez mientras te mueves y juegas cansa mucho. Antes
+de hacerlo en un evento, probadlo en una partida normal.
+\end{bloque}
+
+% ---------------------------------------------------------------- Meshtastic
+\paginam{Meshtastic: qué es}\label{pag:mesh}
+
+\textbf{Meshtastic} es un sistema libre y gratuito de mensajería por radio. Usa
+pequeños aparatos \textbf{LoRa} (nodos) que se conectan al móvil por Bluetooth, o que
+funcionan solos si tienen pantalla y teclado. No transmite voz, pero sí
+\textbf{mensajes de texto} y \textbf{posiciones GPS} entre los miembros del equipo, sin
+cobertura móvil.
+
+\tit{Cómo funciona}
+\begin{itemize}
+\item \textbf{Red en malla}: cada nodo reenvía los mensajes de los demás. Si el jefe no
+  llega a la escuadra pero un nodo intermedio llega a los dos, el mensaje pasa solo.
+\item \textbf{Saltos}: un mensaje puede pasar por varios nodos (3 por defecto, hasta 7)
+  antes de llegar.
+\item \textbf{Canales}: grupos de chat cifrados con una clave. Solo quien tiene la clave
+  lee los mensajes, aunque todos los nodos los reenvían.
+\item \textbf{Mapa}: cada nodo con GPS envía su posición cada cierto tiempo y aparece en
+  el mapa de la aplicación.
+\end{itemize}
+
+\tit{Por qué interesa en airsoft}
+\begin{itemize}
+\item El mando ve \textbf{dónde está cada grupo} sin preguntar por radio.
+\item Mensajes que no son urgentes («Bravo en el Puente», «objetivo cumplido») van por
+  texto y \textbf{dejan libre la radio de voz}.
+\item Llega más lejos que una PMR446 con un nodo en un punto alto, y no necesita licencia.
+\item Se integra con \textbf{ATAK} (Android) e \textbf{iTAK} (iPhone), los mapas
+  tácticos más usados en milsim.
+\end{itemize}
+
+\begin{bloque}[verdesuave]
+\textbf{Legal en Europa:} usa la banda de \textbf{868\,MHz}, de uso libre sin licencia,
+con potencia y tiempo de transmisión limitados (ciclo de trabajo). El firmware lo
+respeta si eliges la región \textbf{EU\_868}. Y como no es radioafición, los canales sí
+pueden ir cifrados.
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{No sustituye a la radio de voz:} un mensaje puede tardar segundos o no llegar.
+Un contacto o una emergencia, siempre por voz.
+\end{bloque}
+
+% ---------------------------------------------------------------- Meshtastic dispositivos
+\paginam{Meshtastic: dispositivos}
+
+Hay muchos nodos compatibles. Estos son los más habituales; los precios son
+aproximados.
+
+\begingroup\small
+\begin{tabularx}{\linewidth}{|P{24mm}|>{\centering\arraybackslash}m{12mm}|>{\centering\arraybackslash}m{11mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Nodo} & \cab{GPS} & \cab{Precio} & \cab{Para qué} \\ \hline
+\textbf{SenseCAP T1000-E} & Sí & 40\,€ & Tarjeta de crédito, resistente al agua y con
+  batería para días. El mejor para que lo lleve cada jugador. \\ \hline
+\textbf{LilyGO T-Echo} & Sí & 60\,€ & Pantalla de tinta electrónica: se lee al sol y
+  gasta muy poco. Buen nodo personal. \\ \hline
+\textbf{RAK WisBlock} (4631) & Opcional & 40--60\,€ & Modular y de muy bajo consumo.
+  Ideal para un nodo fijo con batería o placa solar. \\ \hline
+\textbf{Heltec V3} & No & 20--25\,€ & El más barato. Gasta bastante batería: mejor
+  para probar o para casa. \\ \hline
+\textbf{LilyGO T-Deck} & Opcional & 50--70\,€ & Pantalla y teclado: escribe sin móvil.
+  Para jefes y radioperadores. \\ \hline
+\textbf{Station G2} & No & 100\,€ & Más potencia de salida. Nodo fijo de largo alcance
+  (respeta los límites de la banda). \\ \hline
+\end{tabularx}
+\endgroup
+
+\vspace{0.5mm}
+Compra siempre la versión de \textbf{868\,MHz} (no la de 915, que es para América) y,
+si puedes, con caja y una antena mejor que la que trae de serie.
+
+\tit{Dónde llevarlo}
+\begin{itemize}
+\item \textbf{Alto y fuera del cuerpo}: en la hombrera, en lo alto de la mochila o en
+  el casco. Igual que la radio, el cuerpo y la placa tapan la señal.
+\item \textbf{Antena vertical}, sin cables ni cargadores metálicos pegados.
+\item \textbf{GPS mirando al cielo}: dentro de un bolsillo cerrado o bajo la placa tarda
+  más en situarse.
+\item \textbf{Bien sujeto}: con velcro o una funda MOLLE; un nodo suelto se pierde al
+  arrastrarse.
+\item \textbf{El móvil, guardado}: se mira a cubierto y con el brillo al mínimo.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Un nodo fijo en alto} (un RAK con batería en un árbol o en lo alto de un
+edificio, con permiso del campo) amplía mucho la red. Recógelo al acabar.
+\end{bloque}
+
+% ---------------------------------------------------------------- Meshtastic pasos
+\paginam{Meshtastic: primeros pasos}\label{pag:meshpasos}
+
+Hazlo en casa, con al menos dos nodos y una tarde tranquila. En la página siguiente está el
+detalle de cada ajuste.
+
+\begin{enumerate}[leftmargin=5mm,itemsep=0.6ex]
+\item \textbf{Enrosca la antena antes de encender.} Transmitir sin ella puede estropear el nodo.
+\item \textbf{Actualiza el firmware} desde \url{https://flasher.meshtastic.org}, con cable USB y
+  Chrome o Edge. Todos los nodos, con la misma versión.
+\item \textbf{Instala la aplicación} de Meshtastic en el móvil y empareja el nodo por Bluetooth.
+  El PIN sale en la pantalla; si no tiene, suele ser 123456. Cámbialo.
+\item \textbf{Pon la región EU\_868.} El nodo se reinicia.
+\item \textbf{Ponle nombre}: el indicativo de quien lo va a llevar.
+\item \textbf{Crea vuestro canal} en un solo nodo, con clave aleatoria.
+\item \textbf{Compártelo por QR}: los demás lo escanean con la aplicación y quedan iguales.
+\item \textbf{Prueba}: manda un mensaje, sal a la calle y mira si aparecen todos en el mapa.
+\end{enumerate}
+
+\tit{¿Dónde pongo nuestro canal?}
+\begin{tabularx}{\linewidth}{|P{29mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Opción} & \cab{A favor} & \cab{En contra} \\ \hline
+\textbf{Como canal principal} & Lo más sencillo. La posición se envía por él, solo a los vuestros.
+  & Cambiar su nombre suele \textbf{cambiar la frecuencia}: no os ayudan los nodos de otros. \\
+\hline
+\textbf{Como secundario}, dejando el público de principal & Los nodos de la zona reenvían vuestros
+  mensajes. & Hay que \textbf{quitar la posición en el principal} y activarla en el vuestro, o la
+  verá cualquiera. \\ \hline
+\end{tabularx}
+
+Para una partida, la primera. Si en la zona hay mucha red Meshtastic, la segunda.
+
+\tit{Si algo no va}
+\begin{tabularx}{\linewidth}{|P{40mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Qué pasa} & \cab{Mira esto} \\ \hline
+No se ven entre ellos & Región, \textit{preset} y canal idénticos en todos. \\ \hline
+Se ven, pero no se leen & La clave o el nombre del canal no coinciden. \\ \hline
+No sale en el mapa & GPS sin señal (sácalo al aire libre y espera) o posición desactivada en ese
+  canal. \\ \hline
+La posición sale desplazada & Precisión reducida: súbela al máximo en vuestro canal privado. \\
+\hline
+\end{tabularx}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Roles:} deja a todos en CLIENT. Poner muchos ROUTER «para que llegue más» consigue lo
+contrario: chocan entre ellos y se pierden mensajes.
+\end{bloque}
+
+% ---------------------------------------------------------------- Meshtastic configuracion
+\paginam{Meshtastic: configuración}
+
+Se configura desde la aplicación de Meshtastic (Android, iPhone) o desde
+\url{https://client.meshtastic.org} con el nodo conectado.
+
+\begingroup\small
+\begin{tabularx}{\linewidth}{|P{25mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Ajuste} & \cab{Recomendado para airsoft} \\ \hline
+\textbf{Región} & \textbf{EU\_868}. Es lo primero: sin región, el nodo no transmite. \\
+\hline
+\textbf{Preset} (modem) & \textbf{LONG\_FAST} (por defecto) si el campo es grande; un
+  preset más rápido (MEDIUM\_FAST) si estáis cerca y mandáis muchos mensajes. Todos los
+  nodos, el mismo. \\ \hline
+\textbf{Canal} & Uno propio con \textbf{clave aleatoria}, compartido con un código QR en el
+  briefing. El público por defecto lo lee cualquiera (página~\pageref{pag:meshpasos}). \\ \hline
+\textbf{Nombre} & Nombre corto (4 letras) = vuestro \textbf{indicativo}: «A6», «B6»,
+  «MART». Nada de nombres reales. \\ \hline
+\textbf{Rol} & \textbf{CLIENT} para los jugadores; \textbf{TRACKER} si solo debe
+  mandar su posición; \textbf{ROUTER} solo para un nodo fijo en alto. \\ \hline
+\textbf{Posición} & Cada 1--2 minutos durante la partida. Más a menudo gasta batería y
+  ocupa la red. \\ \hline
+\textbf{Mensajes predefinidos} & Activa \textit{canned messages} con frases fijas
+  («En posición», «Contacto», «Necesito munición»): se envían con un botón. \\ \hline
+\textbf{Bluetooth} & Con PIN fijo y emparejado antes de la partida. \\ \hline
+\end{tabularx}
+\endgroup
+
+\tit{Con ATAK o iTAK}
+Las posiciones y los mensajes del equipo pueden verse en un mapa táctico, con símbolos e
+indicativos. En Android hace falta un complemento; en iPhone se conecta de otra manera. Está
+explicado en la página~\pageref{pag:atak}.
+
+\tit{Normas de uso en partida}
+\begin{itemize}
+\item \textbf{Los muertos no escriben}: eliminado, nada de mensajes.
+\item Algunos eventos prohíben móviles o mapas con posición en tiempo real.
+  \textbf{Pregunta antes.}
+\item Si pierdes un nodo, \textbf{cambia la clave del canal}: quien lo encuentre podría
+  leer vuestros mensajes.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Para empezar:} dos o tres nodos (jefe, radioperador y un punto alto fijo) ya
+dan una buena idea de lo que aporta, sin cambiar la forma de jugar del resto.
+\end{bloque}

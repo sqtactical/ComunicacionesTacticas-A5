@@ -1,0 +1,289 @@
+% =====================================================================
+%  2 (cont.). Baofeng y la ley, CHIRP, otras opciones sin licencia
+% =====================================================================
+
+% ---------------------------------------------------------------- Baofeng
+\paginab{Baofeng y la ley}\label{pag:baofeng}
+
+En los campos se ven muchas \textbf{Baofeng} (UV-5R, UV-82, BF-888S\ldots) y radios
+parecidas. Son baratas, potentes, con antena cambiable y muy configurables. Pero
+\textbf{no son radios PMR446}, y eso tiene consecuencias.
+
+\begin{bloque}[rojoclaro]
+\textbf{Lo que dice la norma, en resumen}
+\begin{itemize}
+\item Una radio solo es PMR446 legal si está \textbf{homologada como tal}: 0,5\,W como
+  máximo y antena fija. Una Baofeng tiene 4--5\,W y antena desmontable, así que
+  \textbf{transmitir con ella en los canales PMR446 no es legal}, aunque sea en la misma
+  frecuencia y aunque bajes la potencia.
+\item Sus otras frecuencias son, sobre todo, \textbf{bandas de radioaficionado}
+  (144--146\,MHz y 430--440\,MHz). Para transmitir ahí hace falta el
+  \textbf{certificado de radioaficionado} (examen) y un \textbf{indicativo} propio.
+\item Fuera de esas bandas hay servicios con dueño: seguridad, ambulancias,
+  ferrocarril, empresas. Transmitir ahí puede causar interferencias graves.
+\item La Ley General de Telecomunicaciones sanciona el uso no autorizado del espectro
+  con \textbf{multas importantes}, y las interferencias se localizan.
+\end{itemize}
+\end{bloque}
+
+\tit{Entonces, ¿para qué sirve una Baofeng sin licencia?}
+\begin{itemize}
+\item \textbf{Para escuchar.} Recibir no necesita licencia. Una Baofeng programada
+  \textbf{solo para recibir} los 16 canales PMR446 es un buen escáner para ver qué
+  canales están ocupados en el campo (página siguiente).
+\item \textbf{Para sacarte la licencia.} Es la radio con la que empieza mucha gente. Con
+  el certificado, podrás usarla en las bandas de radioaficionado.
+\end{itemize}
+
+\tit{Y con licencia}
+Si todo tu equipo tiene licencia de radioaficionado, podéis usar las bandas de 2\,m y
+70\,cm con más potencia y antenas mejores. Recuerda que cada persona que transmite
+necesita su propia licencia, que hay que \textbf{identificarse con el indicativo} y
+respetar el plan de bandas, y que \textbf{no se permite cifrar} las comunicaciones en
+bandas de radioaficionado. Consulta la normativa vigente y, si puedes, a un radioclub
+de tu zona.
+
+\vfill
+\begin{bloque}[verdesuave]
+\textbf{En resumen:} sin licencia, en partida, \textbf{PMR446 homologada}. La Baofeng,
+como escáner o para cuando tengas licencia.
+\end{bloque}
+
+% ---------------------------------------------------------------- Licencia
+\paginab{Sacarte la licencia}\label{pag:licencia}
+
+Es más fácil de lo que parece y te abre las bandas de 2\,m y 70\,cm, con más potencia y antenas a
+tu gusto. No hace falta ser técnico: con unas semanas de estudio y muchos test, se aprueba.
+
+\tit{El examen}
+\begin{tabularx}{\linewidth}{|P{34mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Parte} & \cab{Cómo es} \\ \hline
+\textbf{Electricidad y radioelectricidad} & 30 preguntas tipo test: ley de Ohm, antenas,
+  propagación, partes de una emisora. \\ \hline
+\textbf{Reglamentación} & 30 preguntas: bandas, indicativos, normas y seguridad. \\ \hline
+\textbf{Para aprobar} & Al menos \textbf{15 aciertos en cada parte}, por separado. \\ \hline
+\end{tabularx}
+
+\tit{Los pasos}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{Estudia y haz test}. Hay temarios y simuladores gratuitos en internet. Muchos
+  \textbf{radioclubes} preparan el examen y te dejan probar equipos.
+\item \textbf{Paga la tasa del examen} (modelo 790, unos 24\,€) y presenta la solicitud en la
+  sede electrónica del ministerio, con certificado digital o Cl@ve.
+\item \textbf{Examínate} en la Jefatura Provincial de Inspección de Telecomunicaciones que
+  elijas.
+\item \textbf{Pide la autorización} con el certificado de aprobado (HAREC) y paga su tasa, unos
+  110--115\,€. Hay exenciones, por ejemplo para mayores de 65 años.
+\item \textbf{Recibes tu indicativo}, del tipo EA4XXX. Desde ese momento puedes transmitir.
+\end{enumerate}
+{\footnotesize Importes consultados en 2026. Confírmalos en la sede electrónica antes de pagar.}
+
+\tit{Lo que te da y lo que no}
+\begin{itemize}
+\item \textbf{Sí}: transmitir en las bandas de radioaficionado, usar repetidores, cambiar la
+  antena y montar o modificar tus equipos.
+\item \textbf{No}: transmitir con esos equipos en canales PMR446, usar frecuencias de otros
+  servicios ni \textbf{cifrar}.
+\item \textbf{Es personal}: tu licencia no cubre a los compañeros que no la tienen.
+\item \textbf{Siempre con indicativo}: el de juego («Alfa 6») no sustituye al oficial.
+\end{itemize}
+
+\vfill
+\begin{bloque}[verdesuave]
+\textbf{Mientras estudias, escucha.} Con una radio barata puedes oír repetidores y
+radioaficionados de tu zona sin licencia. Es la mejor forma de aprender cómo se habla.
+\end{bloque}
+
+% ---------------------------------------------------------------- CHIRP
+\paginam{Programar: CHIRP y NewChirp}\label{pag:chirp}
+
+Dos programas libres y gratuitos programan las memorias de muchas radios, Baofeng
+incluidas:
+
+\begin{itemize}
+\item \textbf{CHIRP} (\url{https://chirpmyradio.com}): el clásico, para Windows, Mac y
+  Linux. Usa la versión actual, \textbf{CHIRP-next}; la antigua (\textit{legacy}) ya no
+  se actualiza.
+\item \textbf{NewChirp} (\url{https://newchirp.net}): un proyecto aparte, más nuevo y con
+  una interfaz moderna. Tiene versiones para ordenador, Android e iPhone, y un
+  \textbf{programador web} que funciona \textbf{desde el navegador}, sin instalar nada
+  (en un navegador compatible, como Chrome o Edge, con el cable USB). Aún está en
+  desarrollo: lee siempre la radio y guarda una copia antes de escribir en ella.
+\end{itemize}
+
+\tit{Lo que necesitas}
+\begin{itemize}
+\item \textbf{Cable de programación} USB con el conector de tu radio (en Baofeng, el de
+  dos clavijas tipo Kenwood, o K1). Los que llevan chip FTDI o CH340 dan menos problemas;
+  instala el controlador antes de conectarlo.
+\item La radio \textbf{encendida}, con la batería cargada y el volumen al mínimo.
+\end{itemize}
+
+\tit{Pasos (los mismos en los dos)}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{Lee la radio} (en CHIRP, \textit{Radio $\rightarrow$ Download from
+  radio}). Elige el puerto, la marca y el modelo.
+\item \textbf{Guarda una copia} del archivo tal como venía, antes de tocar nada.
+\item \textbf{Edita las memorias}: frecuencia, nombre, tono, potencia.
+\item \textbf{Escribe en la radio} (\textit{Upload to radio}) y comprueba un par de
+  canales a mano.
+\end{enumerate}
+
+\tit{Escáner PMR446 de solo recepción}
+Para usar la Baofeng como escáner \textbf{sin poder transmitir} en PMR446, crea las 16
+memorias con estos valores:
+
+\begin{tabularx}{\linewidth}{|P{24mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Columna} & \cab{Valor} \\ \hline
+Frequency & La del canal (página~\pageref{sec:radio}): 446.006250, 446.018750\ldots \\ \hline
+Name & PMR01 \ldots PMR16 \\ \hline
+Tone Mode & (vacío), para oír a todos aunque usen subtono \\ \hline
+Duplex & \textbf{off}: desactiva la transmisión en esa memoria \\ \hline
+Mode & NFM (FM estrecha) \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Pon la radio en modo memoria (MR) y activa el escaneo: se parará en los canales con
+actividad. Si una memoria transmite al pulsar el PTT, revisa la columna \textit{Duplex}.
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Consejo:} no mezcles en la misma radio memorias para transmitir y memorias de
+escucha: en plena partida es muy fácil pulsar el PTT en la que no toca.
+\end{bloque}
+
+% ---------------------------------------------------------------- Menu Baofeng
+\paginam{Baofeng: manejo sin ordenador}\label{pag:menubaofeng}
+
+Con CHIRP es más cómodo, pero en el campo no hay ordenador. Esto es lo que hay que saber de la
+\textbf{UV-5R}; en otras Baofeng cambia algún número.
+
+\tit{Las teclas}
+\begin{tabularx}{\linewidth}{|P{30mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Tecla} & \cab{Qué hace} \\ \hline
+\textbf{VFO/MR} & Cambia entre teclear una frecuencia (VFO) y usar las memorias (MR). \\ \hline
+\textbf{A/B} & Elige la línea de arriba o la de abajo. \textbf{Transmites en la que tiene la
+  flecha.} \\ \hline
+\textbf{MONI} (lateral) & Mantenida: abre el silenciador para oír todo. \\ \hline
+\textbf{\#} (dos segundos) & Bloquea y desbloquea el teclado. \\ \hline
+\textbf{*} (dos segundos) & Empieza a escanear. Cualquier tecla lo para. \\ \hline
+\end{tabularx}
+
+\tit{Los menús que importan}
+Pulsa \textbf{MENU}, teclea el número, \textbf{MENU} para entrar, flechas para elegir,
+\textbf{MENU} para guardar y \textbf{EXIT} para salir.
+
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{13mm}|P{34mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{N.º} & \cab{Nombre} & \cab{Qué es y qué poner} \\ \hline
+0 & SQL & Silenciador: entre 1 y 3. \\ \hline
+2 & TXP & Potencia: LOW si estáis cerca. \\ \hline
+4 & VOX & OFF. \\ \hline
+5 & WN & Ancho de canal: NARR (estrecho). Todos igual. \\ \hline
+7 & TDR & Doble escucha: OFF si solo usas un canal. \\ \hline
+8 & BEEP & Tonos de teclas: OFF. \\ \hline
+11 / 13 & R-CTCS / T-CTCS & Subtono al \textbf{recibir} / al \textbf{transmitir}. \\ \hline
+10 / 12 & R-DCS / T-DCS & Lo mismo, con códigos DCS. \\ \hline
+23 & BCL & Bloqueo de canal ocupado: ON. \\ \hline
+27 / 28 & MEM-CH / DEL-CH & Guardar / borrar una memoria. \\ \hline
+39 & ROGER & Pitido final: OFF. \\ \hline
+\end{tabularx}
+
+\tit{Guardar un canal a mano}
+\begin{enumerate}[leftmargin=5mm]
+\item Pasa a \textbf{VFO}, en la línea \textbf{A} (arriba), y teclea la frecuencia.
+\item Pon ancho (5), potencia (2) y, si lo usáis, el subtono de transmisión (13).
+\item \textbf{MENU, 27, MENU}, elige un número libre (los ocupados salen con «CH-») y
+  \textbf{MENU}.
+\item Vuelve a \textbf{MR} y comprueba que está.
+\end{enumerate}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{¿Tono solo al transmitir?} Si pones el 13 y dejas el 11 en OFF, los tuyos te oyen y tú
+oyes a todo el que esté en el canal. Va bien para saber si está ocupado.
+\end{bloque}
+
+% ---------------------------------------------------------------- Comparativa
+\paginab{Comparativa de sistemas}\label{pag:comparativa}
+
+PMR446 es lo más habitual, pero no lo único. Así se comparan las opciones que se ven en
+los campos. Las cifras son orientativas.
+
+\begingroup
+\fontsize{8.4}{9.2}\selectfont
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{|>{\bfseries\RaggedRight\arraybackslash}m{13mm}|*{6}{>{\RaggedRight\arraybackslash}X|}}
+\hline
+\rowcolor{grisclaro} & \cellcolor{celeste}\cab{PMR446} & \cellcolor{rojoclaro}\cab{Baofeng
+  (2\,m/70\,cm)} & \cellcolor{crema}\cab{CB 27\,MHz} & \cellcolor{equipoazul}\cab{DMR (DMR/FM)} &
+  \cellcolor{verdesuave}\cab{Meshtastic (LoRa)} & \cellcolor{equipogris}\cab{Móvil} \\ \hline
+Licencia & No & \textbf{Sí}, de radio\-aficionado & No (en España) & Sí (2\,m/70\,cm), como la Baofeng; no en DMR446 & No & No \\ \hline
+Potencia & 0,5\,W & 1--5\,W & 4\,W (portátil) & 0,5\,W (DMR446) o 1--5\,W & 0,5\,W o menos
+  & -- \\ \hline
+Alcance en bosque & 0,3--0,8\,km & 0,5--1,5\,km & 1--3\,km con antena larga & Como PMR o
+  Baofeng, según banda & 0,5--2\,km; más con nodos en alto & Donde haya cobertura \\ \hline
+Voz o datos & Voz & Voz & Voz & Voz digital y FM; texto corto, ID de quien habla & Texto y
+  posición GPS & Todo \\ \hline
+Precio aprox. & 30--100\,€ la pareja & 20--65\,€ & 130--220\,€ & 90--240\,€ & 25--80\,€ por
+  nodo & El tuyo \\ \hline
+Tamaño & Pequeño & Pequeño & Antena de 1\,m o más & Pequeño & Muy pequeño & -- \\ \hline
+Lo mejor & Legal, barato, todos se entienden & Potencia, antena cambiable,
+  programable & Alcance con antena grande; base o vehículo & En FM habla con PMR y Baofeng; en DMR, sonido limpio, grupos, llamadas privadas y cifrado & Posiciones en mapa, red en malla, sin cobertura
+  & Fotos, mapas, llamadas \\ \hline
+Lo peor & Poco alcance; canales llenos en eventos & Ilegal sin licencia; fácil
+  equivocarse de frecuencia & Antena enorme; mucho ruido; poco práctico encima & Programación compleja (\textit{codeplug}); en DMR no la oyen las analógicas; cifrado no permitido en radioafición & No es voz; retardo; pantalla
+  que delata & Lento, depende de cobertura; suele estar prohibido \\ \hline
+\end{tabularx}
+\endgroup
+
+\vspace{1mm}
+{\footnotesize \textbf{Radios DMR:} casi todas (Retevis, AnyTone, TYT\ldots) son de \textbf{doble modo DMR/FM}. En FM se entienden con el resto (PMR, Baofeng) en la misma frecuencia; en DMR ofrecen sonido digital, grupos y \textbf{cifrado}. Son radios de 2\,m y 70\,cm: necesitan licencia como la Baofeng, transmitir con ellas en canales PMR446 tampoco es legal y en bandas de radioaficionado \textbf{no se permite cifrar}. Las \textbf{DMR446} homologadas (0,5\,W, antena fija) sí se usan sin licencia. \textbf{LPD 433} (69 canales a 10\,mW) viene en algunas radios mixtas, con alcance muy corto.}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Normas del evento:} muchos organizadores fijan qué radios y canales se pueden
+usar, reservan un canal para la organización o prohíben móviles y escuchar al bando
+contrario. Léelas antes de comprar o de planificar.
+\end{bloque}
+
+% ---------------------------------------------------------------- Cual elegir
+\paginab{¿Qué radio elijo?}
+
+\tit{Según tu caso}
+\begin{tabularx}{\linewidth}{|P{33mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Si\ldots} & \cab{Recomendación} \\ \hline
+Empiezas & PMR446 analógica con toma de auricular y un PTT. Nada más. \\ \hline
+Juegas siempre con el mismo equipo & Todos el \textbf{mismo modelo} de PMR446. Si
+  queréis mejor sonido, DMR446, pero todos con la misma. \\ \hline
+Haces milsim con mando y varias escuadras & PMR446 para las escuadras. Quien tenga
+  licencia puede llevar la red de mando en 2\,m o 70\,cm, con más alcance. \\ \hline
+Eres jefe o radioperador & Dos radios, o una con doble escucha, y Meshtastic para
+  ver dónde está cada grupo. \\ \hline
+Hay una base fija o un vehículo & CB 27\,MHz con antena grande, o una estación de
+  radioaficionado si hay licencia. \\ \hline
+Quieres sacarte la licencia & Empieza con una Baofeng como escáner de PMR446 y
+  prepárate el examen. \\ \hline
+\end{tabularx}
+
+\tit{Lo que no cambia, sea cual sea la radio}
+\begin{itemize}
+\item \textbf{Todo el equipo compatible}: misma tecnología, mismo canal, mismo tono.
+\item \textbf{Auricular y PTT}: sin ellos, cualquier radio pierde la mitad de su
+  utilidad.
+\item \textbf{Pilas de repuesto} y la radio \textbf{accesible}
+  (página~\pageref{pag:montaje}).
+\item \textbf{Disciplina}: una radio cara con mensajes largos funciona peor que una
+  barata bien usada.
+\end{itemize}
+
+\vfill
+\begin{bloque}[verdesuave]
+\textbf{En resumen:} para casi todo el mundo, una \textbf{PMR446} bien configurada y
+bien llevada es suficiente. Modelos y precios, en las páginas~\pageref{pag:modelossin}
+y~\pageref{pag:modeloscon}.
+\end{bloque}

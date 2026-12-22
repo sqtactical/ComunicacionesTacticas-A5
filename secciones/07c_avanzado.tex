@@ -1,0 +1,730 @@
+% =====================================================================
+%  8. Mando y nivel avanzado
+% =====================================================================
+
+% ---------------------------------------------------------------- Dirigir la red
+\paginam{Dirigir la red}\label{sec:avanzado}
+
+Con más de seis u ocho personas en un canal hace falta que alguien ponga orden: el
+\textbf{jefe de red}. Suele ser el jefe de escuadra en su canal, y el mando o su
+radioperador en la red de mando.
+
+\tit{Red libre y red dirigida}
+\begin{tabularx}{\linewidth}{|P{20mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Tipo} & \cab{Cómo funciona} & \cab{Cuándo} \\ \hline
+\cellcolor{si}\textbf{Libre} & Cada uno llama a quien necesita, sin pedir permiso. &
+  Poco tráfico: movimiento, espera, equipos pequeños. \\ \hline
+\cellcolor{quiza}\textbf{Dirigida} & Todos llaman primero al jefe de red, y él da el turno. &
+  Mucho tráfico: asalto, varias escuadras, canal saturado. \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Se cambia de una a otra de viva voz: «A todos, aquí Martillo, \textbf{red dirigida}». Los
+contactos y las emergencias reales nunca esperan turno.
+
+\tit{Abrir la red}
+\begin{bloque}[grisclaro]
+\textbf{Martillo:} «A todos, aquí Martillo, abro red, comprobación, cambio.»\par
+\textbf{Alfa 6:} «Alfa 6, alto y claro.»\par
+\textbf{Bravo 6:} «Bravo 6, alto y claro.»\par
+\textbf{Martillo:} «Alfa y Bravo en red. Falta Charlie. Red libre. Corto.»
+\end{bloque}
+
+\tit{Repartir turnos}
+\begin{bloque}[grisclaro]
+\textbf{Alfa 6:} «Martillo, aquí Alfa 6, tengo informe.»\par
+\textbf{Bravo 6:} «Martillo, aquí Bravo 6, contacto.»\par
+\textbf{Martillo:} «Bravo 6, adelante. Alfa 6, espere.»
+\end{bloque}
+
+\tit{Lo que hace un buen jefe de red}
+\begin{itemize}
+\item Da paso por \textbf{prioridad} (página~\pageref{pag:prioridad}), no por orden de
+  llegada.
+\item \textbf{Resume} para todos lo que solo ha oído uno: «Contacto en el Puente, Bravo lo
+  lleva».
+\item Corta con educación lo que sobra: «Alfa 3, deje libre el canal».
+\item Pasa lista si alguien lleva mucho rato callado.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Relevo:} si el jefe de red cae o se queda sin radio, otro toma la red y lo dice: «A
+todos, aquí Alfa 6, asumo la red». Decidid en el briefing quién es.
+\end{bloque}
+
+% ---------------------------------------------------------------- SITREP
+\paginam{Parte de situación}\label{pag:sitrep}
+
+\tit{Las cinco líneas (SITREP)}
+Resume cómo está una escuadra en \textbf{cinco líneas}, siempre en el mismo orden. Se da
+cuando lo pide el mando, a horas fijas o cuando la situación cambia.
+
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{6mm}|P{24mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{\#} & \cab{Línea} & \cab{Ejemplo} \\ \hline
+\textbf{1} & \textbf{Posición} & «En el Depósito.» \\ \hline
+\textbf{2} & \textbf{Enemigo} & «Cuatro al norte, tras la valla. No avanzan.» \\ \hline
+\textbf{3} & \textbf{Estado propio} & «Cinco en juego, una baja. Ámbar en munición.» \\ \hline
+\textbf{4} & \textbf{Qué hago} & «Mantengo y vigilo el camino.» \\ \hline
+\textbf{5} & \textbf{Qué necesito} & «Un médico», o «nada». \\ \hline
+\end{tabularx}
+
+\begin{bloque}[grisclaro]
+«Martillo, aquí Bravo 6, parte. Depósito. Cuatro al norte tras la valla, no avanzan.
+Cinco en juego, una baja, ámbar en munición. Mantengo. Necesito un médico, cambio.»
+\end{bloque}
+
+\vspace{0.5mm}
+SALUTE describe \textbf{al enemigo}; el parte de situación describe \textbf{cómo estás tú}.
+Si una línea no ha cambiado, di «sin cambios» y sigue.
+
+\tit{Cambiar el plan sobre la marcha}
+Cuando el plan ya no vale, el mando da una \textbf{orden de cambio} (en inglés,
+\textit{FRAGO}): solo lo que cambia, no el plan entero.
+
+\begin{tabularx}{\linewidth}{|P{28mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Parte} & \cab{Ejemplo} \\ \hline
+\textbf{Qué ha pasado} & «El Puente está tomado por el enemigo.» \\ \hline
+\textbf{Qué cambia} & «El objetivo es ahora la Iglesia.» \\ \hline
+\textbf{Quién hace qué} & «Alfa asalta. Bravo cubre desde el Depósito.» \\ \hline
+\textbf{Cuándo} & «A la palabra Tijeras.» \\ \hline
+\textbf{Qué sigue igual} & «Canales y punto de reunión, sin cambios.» \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Cada jefe la repite en resumen antes de moverse. Si hay tiempo, avisa antes con una
+\textbf{orden preparatoria}: «Alfa, preparados para movernos en cinco minutos».
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Consejo:} en una orden de cambio, da siempre el \textbf{para qué}. Si luego se
+corta la radio, cada escuadra sabrá qué hacer sin preguntar.
+\end{bloque}
+
+% ---------------------------------------------------------------- Cuadro de señales
+\paginaa{Cuadro de señales}\label{pag:cuadro}
+
+Un \textbf{cuadro de señales} reúne en una hoja lo que cambia con la hora: canales,
+subtonos y contraseñas. Si el contrario encuentra vuestro canal, lo pierde en el siguiente
+cambio.
+
+\tit{Ejemplo}
+\begin{tabularx}{\linewidth}{|P{24mm}|*{3}{>{\centering\arraybackslash}X|}m{27mm}|}
+\hline
+\rowcolor{grisclaro}\cab{Franja} & \cellcolor{amarillo}\cab{Mando} &
+  \cellcolor{celeste}\cab{Alfa} & \cellcolor{verdesuave}\cab{Bravo} &
+  \cab{Reto / respuesta} \\ \hline
+13:00--14:00 & 3 / 17 & 5 / 24 & 11 / 9 & Trigo / Faro \\ \hline
+14:00--15:00 & 7 / 12 & 13 / 28 & 2 / 19 & Cobre / Nube \\ \hline
+15:00--16:00 & 10 / 33 & 4 / 15 & 16 / 21 & Lince / Vela \\ \hline
+\rowcolor{rojoclaro}\textbf{Alternativo} & \multicolumn{3}{c|}{14 / 31, a cualquier hora} &
+  -- \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+{\footnotesize Canal / subtono CTCSS. En cada franja, los canales de las tres redes están
+separados entre sí.}
+
+\tit{Cómo se hace el cambio}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{Relojes en hora} en el briefing. Sin esto, no funciona nada de lo demás.
+\item Dos minutos antes, el jefe de red avisa: «Cambio en dos». \textbf{Nunca} dice por
+  radio a qué canal.
+\item A la hora, todos cambian y el jefe \textbf{pasa lista} en el canal nuevo.
+\item Alguien se queda un minuto en el antiguo para recoger a los despistados.
+\item Quien se pierda mira la hora y el cuadro. Si sigue sin oír a nadie, va al alternativo.
+\end{enumerate}
+
+\tit{Prepararlo bien}
+\begin{itemize}
+\item \textbf{Pocos cambios}: uno por hora, o uno a mitad de partida. Cada cambio es una
+  ocasión de perder a alguien.
+\item Si la radio tiene memorias, guarda los canales \textbf{en el orden del cuadro}: cambiar
+  es girar un clic.
+\item El cuadro lo llevan los \textbf{jefes}; los jugadores, solo su columna.
+\item No cambiéis en mitad de un asalto: el jefe de red puede \textbf{aplazarlo}.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Si se pierde una copia,} dad el cuadro por conocido: palabra clave, todos al
+alternativo y cuadro de reserva. Hay una ficha en la página~\pageref{pag:fichacuadro}.
+\end{bloque}
+
+% ---------------------------------------------------------------- Escuchar al contrario
+\paginaa{Escuchar al contrario}\label{pag:escuchar}
+
+La otra cara de la página~\pageref{pag:escucha}. Si las normas lo permiten, un jugador con
+una radio dedicada a escuchar puede dar más información que una patrulla.
+
+\begin{bloque}[rojoclaro]
+\textbf{Antes de nada:} pregunta a la organización si está permitido. Escucha \textbf{solo
+las redes de la partida}: no escuches, grabes ni difundas comunicaciones ajenas al juego. Y
+no transmitas nunca en el canal del contrario, ni para engañar ni para molestar.
+\end{bloque}
+
+\tit{Encontrar sus canales}
+\begin{enumerate}[leftmargin=5mm]
+\item Usa una radio \textbf{aparte}, sin subtono y, si puedes, con la transmisión anulada
+  (página~\pageref{pag:chirp}).
+\item \textbf{Escanea} los 16 canales desde un sitio alto. Empieza antes del inicio: las
+  comprobaciones de radio delatan canales, indicativos y cuántos son.
+\item Descarta a tu bando, a la organización y a los ajenos. Apunta el resto.
+\item Quédate fijo en el \textbf{canal más útil}, normalmente el de los jefes.
+\end{enumerate}
+
+\tit{Qué se puede sacar}
+\begin{tabularx}{\linewidth}{|P{34mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Si oyes\ldots} & \cab{Puede significar} \\ \hline
+Quién da paso y a quién obedecen & Quién es el jefe y cuántas escuadras hay. \\ \hline
+Una voz cada vez más fuerte & Se acerca a ti, o ha subido a un sitio alto. \\ \hline
+Mucho tráfico de repente & Han tenido un contacto o van a moverse. \\ \hline
+Silencio tras mucho tráfico & Un asalto preparado, o un cambio de canal. \\ \hline
+Una palabra rara repetida & Una palabra clave: apunta qué pasa justo después. \\ \hline
+\end{tabularx}
+
+\tit{Contarlo a los tuyos}
+\begin{itemize}
+\item Separa lo que \textbf{has oído} de lo que \textbf{crees}: «He oído \textit{Puente}
+  dos veces. Creo que van hacia allí».
+\item Pásalo por la red de mando, con la hora. Una información vieja engaña más que ayuda.
+\item Un solo mensaje no basta: \textbf{confírmalo} con lo que ven los tuyos. Pueden saber
+  que escuchas.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Que no se note.} Si reaccionáis al segundo a todo lo que dicen, sabrán que los oís y
+cambiarán de canal. Guardad la ventaja para lo importante.
+\end{bloque}
+
+% ---------------------------------------------------------------- Localizar una emisora
+\paginaa{Localizar una emisora}\label{pag:localizar}
+
+Quien transmite, se delata. Con una radio normal y algo de práctica se puede saber
+\textbf{de qué dirección} viene una señal, y con dos personas, más o menos \textbf{dónde}
+está.
+
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm]
+  \fill[celestepalido] (0,0) rectangle (124,45);
+  \draw[line width=\grosor] (0,0) rectangle (124,45);
+  % conos de error
+  \fill[azulfuerte!35,opacity=0.6] (16,7) -- (81.9,40.6) -- (91.5,24.7) -- cycle;
+  \fill[verdefuerte!35,opacity=0.6] (108,7) -- (59.6,24.6) -- (69.8,41.1) -- cycle;
+  \draw[azulfuerte,line width=1.2pt,dashed] (16,7) -- (86.5,33.6);
+  \draw[verdefuerte!80!black,line width=1.2pt,dashed] (108,7) -- (63.5,33.7);
+  \fill[azulfuerte] (16,7) circle (1.6);
+  \fill[verdefuerte!80!black] (108,7) circle (1.6);
+  \fill[rojo] (75.2,26.7) circle (1.8);
+  \node[font=\footnotesize\bfseries,anchor=north west] at (17,6.2) {Puesto 1};
+  \node[font=\footnotesize\bfseries,anchor=north east] at (107,6.2) {Puesto 2};
+  \node[font=\footnotesize\bfseries,rojo,anchor=south,fill=celestepalido,inner sep=1pt]
+     at (75.2,38.5) {Emisora: donde se cruzan};
+  \draw[rojo,line width=0.8pt] (75.2,38.2) -- (75.2,29);
+\end{tikzpicture}
+\end{center}
+
+\tit{La dirección, con tu propio cuerpo}
+\begin{enumerate}[leftmargin=5mm]
+\item Pega la radio al pecho, con la antena vertical.
+\item Gira despacio mientras el otro transmite. Tu cuerpo hace de pantalla.
+\item Cuando la señal sea \textbf{más débil}, la emisora está \textbf{a tu espalda}. El
+  punto débil se nota mejor que el fuerte.
+\item Repite dos o tres veces y apunta el rumbo con la brújula.
+\end{enumerate}
+
+\tit{Si la señal es demasiado fuerte}
+De cerca, la radio se satura y no notas diferencia al girar. Debilita la señal: sintoniza
+5 o 10\,kHz al lado o, solo para recibir, pon una antena peor.
+
+\tit{Cruzar rumbos}
+\begin{itemize}
+\item Dos puestos \textbf{separados}, a la vez, y que las líneas se crucen lo más cerca
+  posible del ángulo recto.
+\item Cuenta con un error de 15 o 20 grados: a 300 metros son unos \textbf{100 metros} a cada
+  lado. Da una zona, no un punto.
+\item Los edificios y las naves metálicas \textbf{reflejan} la señal y engañan. En campo
+  abierto funciona mucho mejor.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Para practicar:} la \textbf{caza del zorro}. Uno se esconde y transmite diez segundos
+cada minuto; los demás lo buscan. También sirve para encontrar un PTT atascado.
+\end{bloque}
+
+% ---------------------------------------------------------------- Control de emisiones
+\paginaa{Control de emisiones}\label{pag:emcon}
+
+Si a ti te sirve la página anterior, al contrario también. El \textbf{control de
+emisiones} (EMCON) decide quién puede transmitir, cuándo y con qué, según el momento de la partida.
+
+\tit{Cuatro niveles}
+\begin{tabularx}{\linewidth}{|P{23mm}|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{Nivel} & \cab{Qué se permite} & \cab{Cuándo} \\ \hline
+\cellcolor{si}\textbf{1. Libre} & Uso normal de la radio. & Contacto abierto, defensa,
+  zona propia. \\ \hline
+\cellcolor{quiza}\textbf{2. Reducido} & Solo jefes. Mensajes de menos de 5\,s, en potencia
+  baja. & Aproximación. \\ \hline
+\cellcolor{naranjaclaro}\textbf{3. Escucha} & Nadie transmite, salvo contacto o palabra
+  clave. & Infiltración, emboscada. \\ \hline
+\cellcolor{no}\textbf{4. Apagado} & Radios, nodos y móviles sin emitir. & Muy cerca del
+  contrario. \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+El mando fija el nivel («a todos, nivel tres») y quién puede romperlo. Una
+\textbf{emergencia real} lo rompe siempre.
+
+\tit{Hacerse más difícil de encontrar}
+\begin{itemize}
+\item \textbf{Menos tiempo}: tres segundos no dan para tomar un rumbo; treinta, sí.
+\item \textbf{Menos potencia}: la mínima con la que os oís.
+\item \textbf{El terreno a tu favor}: transmite con una loma o un edificio entre tú y el
+  contrario, y vista libre hacia los tuyos.
+\item \textbf{Transmite y muévete}: si estás parado, cambia de sitio después de un mensaje
+  largo.
+\item \textbf{Separa el puesto de mando} de su radioperador: que las antenas no marquen al
+  jefe.
+\end{itemize}
+
+\tit{Lo que emite sin que hables}
+\begin{itemize}
+\item \textbf{Meshtastic} envía posición y datos solo, y reenvía lo de otros. En nivel 4,
+  apágalo.
+\item \textbf{Móvil}: modo avión, si no hace falta para la seguridad.
+\item \textbf{Pantallas, pilotos y pitidos}: no son radio, pero delatan igual.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Silencio no es incomunicación:} con palabras clave, horas acordadas y señas, una
+escuadra puede llegar al objetivo sin pulsar el PTT.
+\end{bloque}
+
+% ---------------------------------------------------------------- Numeros del alcance
+\paginaa{Los números del alcance}\label{pag:numeros}
+
+No hacen falta para jugar, pero explican por qué subir la antena metro y medio puede valer
+tanto como cuadruplicar la potencia.
+
+\tit{Decibelios en un minuto}
+Los decibelios (dB) dicen \textbf{cuántas veces} más o menos señal hay. Se suman y se
+restan:
+
+\begin{tabularx}{\linewidth}{|P{30mm}|*{5}{>{\centering\arraybackslash}X|}}
+\hline
+\cellcolor{grisclaro}\cab{Cambio} & +3\,dB & +6\,dB & +10\,dB & $-$3\,dB & $-$10\,dB \\ \hline
+\cellcolor{grisclaro}\cab{Señal} & $\times$2 & $\times$4 & $\times$10 & la mitad &
+  la décima parte \\ \hline
+\end{tabularx}
+
+\tit{Qué se gana de verdad}
+A ras de suelo la señal cae muy deprisa: para llegar al \textbf{doble de lejos} hacen falta
+unos 12\,dB, es decir, 16 veces más potencia.
+
+\begin{tabularx}{\linewidth}{|L|>{\centering\arraybackslash}m{18mm}|>{\centering\arraybackslash}m{28mm}|}
+\hline
+\rowcolor{grisclaro}\cab{Mejora} & \cab{Ganas} & \cab{Alcance} \\ \hline
+Doblar la potencia & 3\,dB & $\times$1,2 \\ \hline
+Pasar de 0,5 a 5\,W & 10\,dB & $\times$1,8 \\ \hline
+\rowcolor{si}Subir \textbf{una} antena de 1,5 a 3 metros & 6\,dB & $\times$1,4 \\ \hline
+\rowcolor{si}Quitar tu cuerpo de en medio & hasta 10\,dB & hasta $\times$1,8 \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+{\footnotesize Cálculo aproximado para terreno llano y despejado. Con una loma en medio no
+hay potencia que valga.}
+
+\tit{El «tubo» que hay que dejar libre}
+Es la \textbf{zona de Fresnel}. A 446\,MHz, en el punto medio entre las dos radios:
+
+\begin{tabularx}{\linewidth}{|P{48mm}|*{4}{>{\centering\arraybackslash}X|}}
+\hline
+\rowcolor{grisclaro}\cab{Distancia entre radios} & 200\,m & 500\,m & 1\,km & 2\,km \\ \hline
+\textbf{Radio del tubo} & 6\,m & 9\,m & 13\,m & 18\,m \\ \hline
+\textbf{Mínimo despejado} (60\,\%) & 3,5\,m & 5,5\,m & 8\,m & 11\,m \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Con las dos antenas a metro y medio, el suelo ya estorba a partir de unos
+\textbf{40 metros}. Por eso una loma, una torre o un primer piso cambian tanto las cosas.
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Conclusión:} primero la altura, después despejar la antena, luego una antena mejor
+y, en último lugar, la potencia.
+\end{bloque}
+
+% ---------------------------------------------------------------- Antenas
+\paginaa{Antenas: medidas y pérdidas}\label{pag:medidas}
+
+Para quien usa radios con antena desmontable y tiene licencia, y para nodos Meshtastic. En
+una PMR446 la antena no se toca.
+
+\tit{Cuánto mide una antena}
+Cada frecuencia pide su longitud. Para un \textbf{cuarto de onda}, en centímetros:
+
+\begin{bloque}[celeste]
+\centering
+{\impactfont\fontsize{14}{16}\selectfont Longitud (cm) = 7125 / frecuencia (MHz)}
+\end{bloque}
+
+\begin{tabularx}{\linewidth}{|L|*{2}{>{\centering\arraybackslash}m{29mm}|}}
+\hline
+\rowcolor{grisclaro}\cab{Banda} & \cab{Cuarto de onda} & \cab{Media onda} \\ \hline
+CB (27,2\,MHz) & 2,6\,m & 5,2\,m \\ \hline
+2\,m (145\,MHz) & 49\,cm & 98\,cm \\ \hline
+70\,cm (435\,MHz) & 16\,cm & 33\,cm \\ \hline
+Meshtastic (868\,MHz) & 8\,cm & 16\,cm \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+La antena corta que trae la radio está \textbf{acortada} con una bobina: es cómoda, pero
+pierde señal, sobre todo en 2\,m. Una antena de 868 no sirve para 433 ni para 915.
+
+\tit{Lo que se pierde en el cable}
+\begin{tabularx}{\linewidth}{|L|*{3}{>{\centering\arraybackslash}m{20mm}|}}
+\hline
+\rowcolor{grisclaro}\cab{Cable (dB por metro)} & \cab{145\,MHz} & \cab{435\,MHz} &
+  \cab{868\,MHz} \\ \hline
+RG-174, RG-316 (finos) & 0,3 & 0,6 & 1,0 \\ \hline
+RG-58 & 0,2 & 0,4 & 0,6 \\ \hline
+LMR-240 (grueso) & 0,1 & 0,2 & 0,25 \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Un metro de RG-174 en la mochila casi no se nota en 70\,cm. \textbf{Cinco metros} hasta un
+árbol se comen la mitad de la señal (3\,dB): para eso, cable grueso.
+
+\tit{Comprobar que va bien: la ROE}
+La \textbf{ROE} (SWR) indica cuánta potencia rebota en la antena y vuelve a la radio. Se
+mide con un medidor o un analizador barato tipo NanoVNA (página siguiente).
+
+\begin{tabularx}{\linewidth}{|P{23mm}|P{23mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{ROE} & \cab{Rebota} & \cab{Qué hacer} \\ \hline
+\cellcolor{si}Hasta 1,5 & 4\,\% & Perfecta. \\ \hline
+\cellcolor{quiza}Hasta 2 & 11\,\% & Aceptable. \\ \hline
+\cellcolor{no}3 o más & 25\,\% o más & No transmitas: revisa conector, cable y banda. \\ \hline
+\end{tabularx}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Mide con el equipo puesto:} una antena perfecta sobre la mesa puede ir mal pegada a
+una placa o al cuerpo.
+\end{bloque}
+
+% ---------------------------------------------------------------- Ajustar la antena
+\paginaa{Ajustar la antena}\label{pag:ajustar}
+
+Ajustar una antena es hacer que \textbf{resuene} en la frecuencia que usas: ahí la ROE es
+mínima. Se puede con las de varilla, hilo o telescópicas. Las flexibles de serie no se
+ajustan: si salen mal, se cambian.
+
+\tit{Con un NanoVNA}
+\begin{enumerate}[leftmargin=5mm]
+\item \textbf{Elige el rango}: algo más ancho que la banda (para 2\,m, de 130 a 160\,MHz).
+\item \textbf{Calibra} con las tres piezas del kit (abierto, corto y carga de 50 ohmios),
+  puestas donde irá la antena: al final del cable o adaptador que uses para medir.
+\item \textbf{Conecta la antena} montada como la vas a llevar, lejos de metales, y no la
+  toques mientras mides.
+\item \textbf{Busca el punto más bajo} de la curva de ROE y apunta su frecuencia.
+\item \textbf{Corrige} según la tabla y vuelve a medir.
+\end{enumerate}
+
+\begin{tabularx}{\linewidth}{|L|L|}
+\hline
+\rowcolor{grisclaro}\cab{El mínimo cae\ldots} & \cab{Qué hacer} \\ \hline
+\cellcolor{quiza}Por \textbf{debajo} de tu frecuencia & Está larga: \textbf{acórtala}. \\ \hline
+\cellcolor{quiza}Por \textbf{encima} de tu frecuencia & Está corta: \textbf{alárgala}. \\ \hline
+\cellcolor{si}En tu frecuencia, ROE menor de 2 & Déjala así. \\ \hline
+\cellcolor{no}En tu frecuencia, pero ROE alta & No es la longitud: revisa cable, conector y
+  contrapeso. \\ \hline
+\end{tabularx}
+
+\begin{bloque}[celeste]
+\centering{\impactfont\fontsize{12.5}{14}\selectfont Largo nuevo = largo actual × MHz medidos / MHz deseados}\par
+\normalfont\small Varilla de 49\,cm que resuena en 140 y la quieres en 145\,MHz: 49 × 140 / 145 =
+47,3\,cm.
+\end{bloque}
+
+\textbf{Corta de menos}: primero la mitad de lo que salga, mide y repite. Cortar es fácil;
+alargar, no.
+
+\tit{Si no te apañas: Chirptenna VNA}
+\textbf{Chirptenna VNA} (\url{https://sqtactical.github.io/Chirptenna-VNA/}) es un asistente
+web gratuito, del autor de esta guía. Conectas el NanoVNA por USB, eliges la banda y te dice
+si hay que \textbf{alargar o cortar, y cuánto}. También guía la calibración.
+\begin{itemize}
+\item Necesita \textbf{Chrome o Edge en un ordenador}. Es para NanoVNA-H y H4 con firmware
+  DiSlord. Trae un \textbf{modo simulado} para practicar sin equipo.
+\item Está en \textbf{fase alfa}: compara el resultado con la pantalla del NanoVNA antes de
+  cortar.
+\end{itemize}
+
+\vfill
+\begin{bloque}[rojoclaro]
+\textbf{Nunca transmitas hacia el NanoVNA:} conectarlo a una radio y pulsar el PTT lo
+estropea. Va a la antena, no a la radio.
+\end{bloque}
+
+% ---------------------------------------------------------------- DMR
+\paginaa{DMR: qué hay que configurar}\label{pag:dmr}
+
+En una radio DMR/FM, cada canal se programa como analógico o como digital. En \textbf{FM} se
+configura igual que cualquier otra. En \textbf{DMR} tienen que coincidir más cosas, y si
+falla una sola no se oye nada.
+
+\begin{tabularx}{\linewidth}{|P{33mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Ajuste} & \cab{Qué es y qué poner} \\ \hline
+\textbf{Frecuencia} & La misma en recepción y transmisión: de radio a radio, sin
+  repetidor. \\ \hline
+\textbf{Código de color} (\textit{color code}) & De 0 a 15. Hace el papel del subtono: el
+  mismo en todas. \\ \hline
+\textbf{Ranura} (\textit{time slot}) & 1 o 2. La misma en todas. \\ \hline
+\textbf{Grupo} (\textit{talkgroup}) & A quién llamas. Uno por escuadra y otro para
+  todos. \\ \hline
+\textbf{Lista de recepción} (\textit{RX group list}) & Qué grupos oyes. El fallo más típico:
+  si el grupo no está en la lista, no lo oyes. \\ \hline
+\textbf{ID de radio} & Un número distinto por radio. Con la agenda cargada, sale el
+  indicativo de quien habla. \\ \hline
+\textbf{Clave de cifrado} & La misma clave y el mismo tipo en todas, y solo donde la
+  licencia lo permita. \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Todo junto es el \textbf{codeplug}: el archivo que se carga desde el ordenador. Hazlo en una
+radio, pruébalo y cópialo a las demás cambiando solo el ID.
+
+\tit{En qué se nota}
+\begin{itemize}
+\item \textbf{Suena limpio hasta que se corta}: no avisa con ruido como la FM. Si oyes voz
+  «robótica», estás al límite.
+\item \textbf{Espera un segundo} tras pulsar: el digital tarda algo más en arrancar.
+\item \textbf{Mensajes cortos y llamadas a uno solo}, sin ocupar los oídos del resto.
+\item \textbf{El ID delata}: cualquiera con una DMR puede ver qué número transmite. Que no sea
+  un dato personal.
+\end{itemize}
+
+\begin{bloque}[rojoclaro]
+\textbf{Sin licencia}, solo una \textbf{DMR446} homologada (0,5\,W y antena fija). \textbf{En
+bandas de radioaficionado}: licencia, tu indicativo oficial y sin cifrar. Ni el código de
+color ni el grupo son cifrado: otra DMR puede oírte.
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Lleva siempre un canal FM de reserva} en la misma radio: si el digital falla o se une
+alguien con una analógica, seguís hablando.
+\end{bloque}
+
+% ---------------------------------------------------------------- DMR ejemplo
+\paginaa{DMR: un ejemplo completo}\label{pag:dmrejemplo}
+
+Dos escuadras y un mando, con radios DMR/FM. \textbf{F1}, \textbf{F2} y \textbf{F3} son tres
+frecuencias que os permita vuestra licencia, o tres canales en radios DMR446.
+
+\tit{1. Los grupos y los ID}
+\begin{tabularx}{\linewidth}{|L|>{\centering\arraybackslash}m{17mm}||L|>{\centering\arraybackslash}m{17mm}|}
+\hline
+\rowcolor{grisclaro}\cab{Grupo} & \cab{Número} & \cab{Radio} & \cab{ID} \\ \hline
+Todos & 100 & Martillo & 1 \\ \hline
+Alfa & 101 & Alfa 6 & 16 \\ \hline
+Bravo & 102 & Bravo 6 & 26 \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+{\footnotesize Números de ejemplo para radios sin licencia. En bandas de radioaficionado se usa
+el ID personal que asigna RadioID a cada indicativo.}
+
+\tit{2. Los canales}
+\begin{tabularx}{\linewidth}{|P{21mm}|*{5}{>{\centering\arraybackslash}X|}}
+\hline
+\rowcolor{grisclaro}\cab{Canal} & \cab{Frec.} & \cab{Tipo} & \cab{Color / ranura} & \cab{Llama a} &
+\cab{Oye a} \\ \hline
+\cellcolor{amarillo}\textbf{MANDO} & F1 & DMR & 1 / 1 & 100 & 100 \\ \hline
+\cellcolor{celeste}\textbf{ALFA} & F2 & DMR & 1 / 1 & 101 & 101, 100 \\ \hline
+\cellcolor{verdesuave}\textbf{BRAVO} & F3 & DMR & 1 / 1 & 102 & 102, 100 \\ \hline
+\cellcolor{grisclaro}\textbf{RESERVA} & F2 & FM & Tono 151,4 & -- & -- \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Después, mete los cuatro en una \textbf{zona} llamada «PARTIDA»: es la carpeta que se elige en la
+radio. Un canal que no esté en ninguna zona no aparece.
+
+\tit{3. Por qué así}
+\begin{itemize}
+\item \textbf{Una frecuencia por red.} Dos grupos en la misma frecuencia no se oyen, pero
+  \textbf{se estorban}: solo puede hablar uno a la vez.
+\item \textbf{Todos oyen el 100} en su canal: quien cambie a ALFA y llame al 100 habla a todos los
+  que estén en esa frecuencia, sean de la escuadra que sean.
+\item \textbf{La ranura} solo reparte de verdad el canal con un repetidor. De radio a radio, pon
+  la 1 en todas y olvídate.
+\end{itemize}
+
+\tit{4. Si no se oye}
+\begin{tabularx}{\linewidth}{|P{43mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Qué pasa} & \cab{Causa más probable} \\ \hline
+Se enciende el piloto, sin voz & Grupo fuera de la lista de recepción, o color distinto. \\ \hline
+La radio pita y no transmite & Canal ocupado, o canal marcado como solo recepción. \\ \hline
+Voz rota o ruidos raros & Clave de cifrado distinta, o límite de alcance. \\ \hline
+Sale un número, no un nombre & Falta la agenda de contactos. \\ \hline
+\end{tabularx}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{El modo promiscuo} (\textit{promiscuous} o \textit{digital monitor}) hace que la radio oiga
+todos los grupos. Actívalo para encontrar un fallo: si así se oye, el problema es la lista.
+\end{bloque}
+
+% ---------------------------------------------------------------- ATAK
+\paginaa{ATAK en partida}\label{pag:atak}
+
+\textbf{ATAK} (Android) e \textbf{iTAK} (iPhone) son mapas tácticos gratuitos: muestran dónde
+está cada uno y permiten compartir marcas, rutas y mensajes. Necesitan un medio para enviar
+los datos: \textbf{Meshtastic}, si no hay cobertura, o internet y un servidor, si la hay.
+
+\tit{Conectarlo con Meshtastic}
+\begin{tabularx}{\linewidth}{|P{17mm}|L|}
+\hline
+\cellcolor{equipoverde}\textbf{Android} & Instala ATAK, la aplicación de Meshtastic y el
+  \textbf{complemento} de Meshtastic para ATAK. Las versiones tienen que ser compatibles entre
+  sí: compruébalo antes y no actualices la víspera. \\ \hline
+\cellcolor{equipoazul}\textbf{iPhone} & iTAK no admite complementos. La propia aplicación de
+  Meshtastic lleva un \textbf{servidor TAK}: exporta de ella el paquete de datos y ábrelo en
+  iTAK. Tiene que seguir abierta o se corta. \\ \hline
+\end{tabularx}
+
+\vspace{0.5mm}
+Pon el nodo en el rol \textbf{TAK}, o \textbf{TAK\_TRACKER} si va solo, sin móvil, y
+únicamente envía su posición.
+
+\tit{Prepararlo en casa}
+\begin{itemize}
+\item \textbf{Descarga el mapa} del campo para usarlo sin conexión.
+\item Pon tu \textbf{indicativo}, el color de tu escuadra y tu función.
+\item Marca límites del campo, zona segura, botiquín y puntos de referencia, y
+  \textbf{comparte} esas marcas con todos.
+\item Prueba con dos o tres personas en la calle antes de llevarlo a una partida.
+\end{itemize}
+
+\tit{Usarlo bien}
+\begin{itemize}
+\item \textbf{Marca al enemigo con la hora}, y borra lo viejo. Un mapa lleno de marcas de hace
+  media hora engaña.
+\item La posición llega \textbf{con retraso}: sirve para saber por dónde anda un grupo, no
+  para decidir si disparas.
+\item \textbf{Un operador por escuadra} basta. Los demás, con la cabeza alta.
+\item Móvil en funda, brillo al mínimo, sin sonidos y con batería externa.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{El mapa no sustituye a la radio ni al papel:} si se acaba la batería, el jefe tiene
+que poder seguir con un mapa impreso y su ficha.
+\end{bloque}
+
+% ---------------------------------------------------------------- Caso practico
+\paginam{Caso práctico}\label{pag:caso}
+
+Un bando con dos escuadras tiene que tomar la Iglesia. Todo lo de la guía, junto:
+
+\begingroup\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}m{10mm}|L|P{35mm}|}
+\hline
+\rowcolor{grisclaro}\cab{Hora} & \cab{Lo que se oye} & \cab{Qué está pasando} \\ \hline
+14:00 & \textbf{Martillo:} «A todos, aquí Martillo, abro red, comprobación, cambio.» &
+  Red de mando abierta. Contestan los jefes. \\ \hline
+14:15 & \textbf{Alfa 6:} «Martillo, aquí Alfa 6, Linterna.» & Palabra clave: Alfa ha llegado
+  a su punto. \\ \hline
+\rowcolor{naranjaclaro}14:22 & \textbf{Bravo 2:} «¡Contacto! A las once, sesenta metros, tres
+  tras la valla.» & En la red de Bravo, para su escuadra. \\ \hline
+14:23 & \textbf{Bravo 6:} «Martillo, aquí Bravo 6, contacto al norte del Puente, tres
+  enemigos, los fijamos, cambio.» & El jefe lo resume en la red de mando, con un punto de
+  referencia. \\ \hline
+14:24 & \textbf{Martillo:} «Alfa 6, aquí Martillo, a la Iglesia por la izquierda, ya, Bravo los
+  tiene fijados, cambio.» & Orden: quién, qué, dónde, cuándo y para qué. \\ \hline
+14:24 & \textbf{Alfa 6:} «A la Iglesia por la izquierda, ya. Ejecuto.» & Repite en resumen y
+  confirma. \\ \hline
+\rowcolor{quiza}14:31 & \textbf{Martillo:} «A todos, aquí Martillo, Tormenta, Tormenta.» &
+  Otro grupo pisa el canal: la red de mando pasa al alternativo. \\ \hline
+14:32 & \textbf{Martillo:} «Aquí Martillo, comprobación.» \textbf{Alfa 6:} «Alfa 6, alto y
+  claro.» & Lista en el canal nuevo. Bravo no contesta. \\ \hline
+14:33 & \textbf{Alfa 6:} «Martillo, oigo a Bravo 5, hago de relé: Bravo 6 es baja, Bravo 5
+  asume, ámbar en munición.» & Relé y sustitución del jefe. \\ \hline
+\rowcolor{si}14:40 & \textbf{Martillo:} «Tijeras, Tijeras, Tijeras.» & Asalto de las dos
+  escuadras a la vez. \\ \hline
+14:46 & \textbf{Alfa 6:} «Martillo, aquí Alfa 6, Cosecha, cambio.» \textbf{Martillo:}
+  «Recibido, Cosecha. Corto.» & Objetivo cumplido. \\ \hline
+\end{tabularx}
+\endgroup
+
+\tit{Fíjate en}
+\begin{itemize}
+\item En 46 minutos, la red de mando ha tenido \textbf{unos pocos mensajes}, casi todos de
+  menos de diez segundos.
+\item Bravo 6, eliminado, \textbf{no vuelve a hablar}: lo hace su sustituto.
+\item Nadie ha dicho en claro cuándo empezaba el asalto.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Ensáyalo en voz alta:} repartid los papeles y leedlo alrededor de una mesa. Después,
+repetidlo inventando los mensajes.
+\end{bloque}
+
+% ---------------------------------------------------------------- Entrenar
+\paginam{Entrenar y revisar}\label{pag:entrenar}
+
+Hablar bien por radio se entrena, y no hace falta un campo: vale un parque, sin réplicas y con
+las radios de siempre.
+
+\tit{Seis ejercicios cortos}
+\begin{tabularx}{\linewidth}{|P{31mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Ejercicio} & \cab{Cómo se hace} \\ \hline
+\textbf{El dibujo} & Uno describe por radio un dibujo sencillo y otro lo copia sin verlo.
+  Enseña a ser claro. \\ \hline
+\textbf{Cadena de relés} & Un informe SALUTE pasa por cuatro personas. Se compara el
+  principio con el final. \\ \hline
+\textbf{Diez segundos} & Cronómetro en mano: contacto completo en menos de diez segundos,
+  después de correr cincuenta metros. \\ \hline
+\textbf{Canal perdido} & Sin avisar, el jefe dice «Tormenta». Se mide cuánto tardan todos en
+  contestar en el alternativo. \\ \hline
+\textbf{A ciegas} & Con guantes y ojos cerrados: cambiar de canal, bajar el volumen y poner el
+  bloqueo. \\ \hline
+\textbf{Cae el jefe} & A mitad de ejercicio, el jefe deja de hablar. ¿Cuánto tarda alguien en
+  asumir? \\ \hline
+\end{tabularx}
+
+\tit{Revisión después de la partida}
+Diez minutos, con todos y sin buscar culpables:
+\begin{enumerate}[leftmargin=5mm]
+\item ¿Qué \textbf{tenía que pasar} y qué \textbf{pasó}?
+\item ¿Qué mensaje llegó tarde, mal o no llegó? ¿Por qué?
+\item ¿Dónde no había señal? Apuntadlo en el \textbf{mapa de cobertura}.
+\item ¿Qué palabra clave o indicativo se confundió? Cambiadlo.
+\item \textbf{Una sola cosa} que mejorar en la próxima, y quién se encarga.
+\end{enumerate}
+
+\begin{bloque}[celeste]
+\textbf{Mide tres cosas} y compáralas entre partidas: cuánto tardáis en estar todos en el
+canal alternativo, cuántas veces hubo que decir «repita» y cuántas radios fallaron por
+pilas o cables.
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Rotad los puestos:} que todos hagan alguna vez de jefe de red y de radioperador.
+Quien ha tenido que ordenar un canal habla mucho mejor en él.
+\end{bloque}

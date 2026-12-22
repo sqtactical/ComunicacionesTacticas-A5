@@ -1,0 +1,15 @@
+% !TEX program = pdflatex
+% Fichas y chuletas sueltas: dos A5 por cara de un A4 apaisado, para cortar por la mitad.
+% Necesita ComunicacionesTacticas_multicam.pdf en la misma carpeta.
+% Las paginas salen en este orden para que cada A5 lleve dos fichas seguidas, delante y detras.
+% \pI es la pagina de "Plan de comunicaciones" en la guia: cambiala si se mueve.
+\newcount\pI \pI=77
+\documentclass[a4paper]{article}
+\usepackage{pdfpages}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Comunicaciones tácticas - fichas A5},pdfauthor={@sqtactical}}
+\newcommand{\n}[1]{\the\numexpr\pI+#1\relax}
+\edef\orden{\n0,\n2,\n3,\n1,\n4,\n6,\n7,\n5}
+\begin{document}
+\edef\x{\noexpand\includepdf[pages={\orden},nup=2x1,landscape]{ComunicacionesTacticas_multicam.pdf}}\x
+\end{document}

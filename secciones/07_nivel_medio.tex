@@ -1,0 +1,205 @@
+% =====================================================================
+%  7. Nivel medio
+% =====================================================================
+
+% ---------------------------------------------------------------- Terreno
+\paginam{Terreno y propagación}\label{sec:medio}
+
+En la página~\pageref{pag:alcance} viste las reglas básicas del alcance. En partidas
+grandes o campos con relieve conviene entender un poco más \textbf{por qué} se pierde
+la señal, para elegir bien dónde se coloca cada uno.
+
+\tit{Línea de visión}
+A 446\,MHz la señal se comporta casi como la luz: si desde tu antena «ves» la del otro,
+os oiréis bien; si hay una loma en medio, probablemente no. Pero no basta con ver la
+línea recta: la señal necesita un \textbf{«tubo» despejado} alrededor de esa línea. Con
+la antena a la altura del pecho, el propio suelo ya se come parte de ese tubo a pocas
+decenas de metros (los números, en la página~\pageref{pag:numeros}).
+
+\tit{Qué absorbe y qué refleja}
+\begin{tabularx}{\linewidth}{|P{30mm}|L|}
+\hline
+\rowcolor{grisclaro}\cab{Obstáculo} & \cab{Efecto} \\ \hline
+\textbf{Tierra, rocas, lomas} & Bloquean casi del todo. Detrás de una loma hay
+  «sombra» de radio. \\ \hline
+\textbf{Vegetación} & Absorbe, sobre todo con hojas y mojada. Un pinar tras la lluvia
+  reduce mucho el alcance. \\ \hline
+\textbf{Hormigón y ladrillo} & Atenúan mucho; dentro de una nave o un sótano, el
+  alcance cae a decenas de metros. \\ \hline
+\textbf{Metal} (naves, vehículos, vallas) & Bloquea y refleja. Puede crear zonas
+  muertas y, a veces, rebotes útiles. \\ \hline
+\textbf{Cuerpos humanos} & El tuyo, sobre todo: la radio pegada al pecho, con el
+  cuerpo entre ella y el otro, pierde mucho. \\ \hline
+\end{tabularx}
+
+\tit{Trucos de campo}
+\begin{itemize}
+\item \textbf{Ventanas y puertas}: dentro de un edificio, acércate a una ventana que dé
+  hacia el otro.
+\item \textbf{Crestas}: no hace falta subir a la cima. Asomarte a la cresta suele
+  bastar para ver el otro valle.
+\item \textbf{Rebotes}: en zonas urbanas, la señal llega a veces por reflexión en un
+  edificio. Si no te oyen, prueba a moverte unos metros a un lado.
+\item \textbf{Puestos fijos}: el mando y los radioperadores, en sitios altos y
+  despejados, aunque sea un poco por detrás de la acción.
+\end{itemize}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Mapa de cobertura:} en un campo donde jugáis a menudo, apuntad en el mapa las
+zonas donde la radio no llega. Os ahorraréis muchos «¿me recibes?».
+\end{bloque}
+
+% ---------------------------------------------------------------- Rele
+\paginam{Relé y retransmisión}\label{pag:rele}
+
+Cuando el mando y una escuadra no se oyen, pero un tercero oye a los dos, ese tercero
+puede \textbf{retransmitir} los mensajes: hace de \textbf{relé}.
+
+\begin{bloque}[grisclaro]
+\textbf{Bravo 6:} «Martillo, aquí Bravo 6, cambio.» \textit{(sin respuesta)}\par
+\textbf{Alfa 6:} «Bravo 6, aquí Alfa 6, Martillo no te recibe. Te hago de relé,
+adelante, cambio.»\par
+\textbf{Bravo 6:} «Alfa 6, pasa a Martillo: Bravo en el Puente, contacto al norte,
+seis enemigos, cambio.»\par
+\textbf{Alfa 6:} «Martillo, aquí Alfa 6, relé de Bravo 6: Bravo en el Puente, contacto
+al norte, seis enemigos, cambio.»\par
+\textbf{Martillo:} «Recibido. Pasa a Bravo: mantened el Puente, cambio.»
+\end{bloque}
+
+\tit{Reglas del relé}
+\begin{itemize}
+\item \textbf{Repite literalmente}, sin resumir ni interpretar. Si no lo has entendido
+  bien, pide que lo repitan antes de pasarlo.
+\item Di siempre \textbf{«relé de\ldots»} para que el destinatario sepa de quién es el
+  mensaje.
+\item Si la situación va a durar, el mando puede \textbf{nombrar un relé fijo}: un
+  jugador en un punto alto con dos radios, una en cada canal.
+\end{itemize}
+
+\tit{¿Y los repetidores?}
+Un \textbf{repetidor} es una estación que recibe en una frecuencia y retransmite a la
+vez en otra, con más potencia y desde un sitio alto. Multiplica el alcance, pero:
+
+\begin{bloque}[rojoclaro]
+\textbf{En PMR446 los repetidores no están permitidos}, ni tampoco amplificadores ni
+antenas exteriores. Los repetidores de las bandas de radioaficionado son para
+radioaficionados con licencia y se usan según sus normas, no para coordinar una
+partida entre jugadores sin licencia.
+\end{bloque}
+
+El \textbf{relé humano} es la forma legal y sencilla de salvar la distancia con PMR446:
+un compañero en alto, con una o dos radios, vale más que cualquier aparato.
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Retransmitir cuesta tiempo:} cada relé duplica lo que se ocupa el canal. Usadlo
+para lo importante y dejad lo demás para cuando volváis a tener contacto directo.
+\end{bloque}
+
+% ---------------------------------------------------------------- Escucha enemiga
+\paginam{Te están escuchando}\label{pag:escucha}
+
+Da por hecho que \textbf{el otro bando puede oír tu canal}. Con 16 canales PMR446, una
+radio en modo escaneo y el subtono apagado, se encuentran todas las conversaciones del
+campo en pocos minutos.
+
+\tit{Lo que no protege}
+\begin{itemize}
+\item \textbf{Los subtonos}: solo filtran lo que oyes tú (página~\pageref{pag:subtonos}).
+\item \textbf{Los «canales privados»} o códigos de privacidad de algunas radios: son
+  subtonos con otro nombre.
+\item \textbf{Los distorsionadores de voz} (\textit{scrambler}) de las radios baratas:
+  invierten la voz, y otra radio igual la desinvierte sin esfuerzo.
+\end{itemize}
+
+\tit{Lo que sí ayuda}
+\begin{itemize}
+\item \textbf{Transmitir poco}: lo que no se dice, no se oye.
+\item \textbf{No dar posiciones en claro}: usa puntos de referencia con nombres
+  propios del equipo, cuadrícula codificada (página siguiente) o puntos de fase.
+\item \textbf{Palabras clave} para las órdenes (página~\pageref{pag:palabras}).
+\item \textbf{Cambiar de canal} a horas acordadas (página~\pageref{pag:cuadro}) o al oír
+  una palabra clave.
+\item \textbf{Hablar bajo} y con auricular: el enemigo también puede oírte sin radio.
+\end{itemize}
+
+\tit{Engaño}
+Si sabes que te escuchan, puedes usarlo: una orden falsa en el canal principal mientras
+la verdadera va por enlace a pie. Hacedlo solo si todos los vuestros están en el ajo, o
+confundiréis a vuestro propio bando.
+
+\begin{bloque}[rojoclaro]
+\textbf{Normas y juego limpio:} cada evento decide si se puede escuchar al bando
+contrario. Si está prohibido, no lo hagas. Y \textbf{nunca} interfieras a propósito un
+canal (transmitir ruido o música para bloquearlo): además de antideportivo, interferir
+comunicaciones es ilegal.
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{Cifrado de verdad:} muchas radios DMR lo traen (ARC4, AES), pero solo se puede
+usar donde la licencia lo permite, como en radios profesionales. En las bandas de
+radioaficionado está prohibido, y en PMR446 analógico no existe. Por eso en airsoft se
+usan sobre todo los códigos sencillos de la página siguiente.
+\end{bloque}
+
+% ---------------------------------------------------------------- Codigos
+\paginam{Códigos sencillos}\label{pag:codigos}
+
+Estos códigos no son seguridad real: cualquiera con tiempo los rompe. Pero en una
+partida bastan para que el enemigo no entienda una posición en los segundos que
+importan.
+
+\tit{Números con una palabra clave}
+Se elige una palabra de \textbf{diez letras sin ninguna repetida}. Cada letra representa
+una cifra: la primera es 1, la segunda 2\ldots{} y la décima, 0. La clásica en
+castellano:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\rowcolor{amarilloclaro}\textbf{M} & \textbf{U} & \textbf{R} & \textbf{C} & \textbf{I} &
+\textbf{E} & \textbf{L} & \textbf{A} & \textbf{G} & \textbf{O} \\ \hline
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 0 \\ \hline
+\end{tabular}
+\end{center}
+
+\begin{bloque}[grisclaro]
+«Estamos en cuadrícula Charlie \textbf{Romeo}» = Charlie 3.\par
+«Contacto a \textbf{India Oscar} metros» = 50 metros.
+\end{bloque}
+
+Al ser tan conocida, conviene cambiar \textbf{murciélago} por otra palabra del equipo,
+como \textit{ventrículo}. Comprobad que tiene diez letras y ninguna repetida.
+
+\tit{Cuadrícula desplazada}
+Se acuerda sumar una cantidad fija a cada coordenada: con «más dos», la casilla real
+Charlie~3 se dice Echo~5. Sencillo de usar con prisa y suficiente para muchas partidas.
+
+\tit{Autenticación}
+Si dudas de que quien habla sea de los tuyos, pide autenticación con una tabla acordada
+antes de la partida:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|c|c||c|c||c|c|}
+\hline
+\rowcolor{grisclaro}\cab{Reto} & \cab{Resp.} & \cab{Reto} & \cab{Resp.} & \cab{Reto} &
+\cab{Resp.} \\ \hline
+Alfa & Tango & Kilo & Delta & Sierra & Lima \\ \hline
+Bravo & Uniform & Mike & Golf & Victor & Hotel \\ \hline
+\end{tabular}
+\end{center}
+
+\begin{bloque}[grisclaro]
+\textbf{Martillo:} «Bravo 6, autentique Kilo, cambio.»\par
+\textbf{Bravo 6:} «Delta, cambio.»
+\end{bloque}
+
+\vfill
+\begin{bloque}[crema]
+\textbf{No reutilices un reto} en la misma partida: el enemigo que escucha ya conoce la
+respuesta. Tacha cada pareja al usarla.
+\end{bloque}

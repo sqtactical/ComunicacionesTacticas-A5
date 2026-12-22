@@ -1,0 +1,9 @@
+# Fuentes con licencia: no se redistribuyen
+fuentes/
+
+# Archivos de compilacion
+*.aux
+*.log
+*.out
+*.toc
+/*.pdf
