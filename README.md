@@ -60,7 +60,7 @@ Los PDF usan fuentes libres incluidas en TeX Live y Overleaf: IBM Plex Sans Cond
 ## Licencia
 
 - **Código LaTeX** (estilo, macros, plantillas y archivos `.tex`): [AGPL-3.0](LICENSE).
-- **Contenido** (textos, imágenes y PDF): [CC BY-NC-SA 4.0](LICENSE-CONTENIDO). Puedes compartirlo y adaptarlo sin fines comerciales, citando la fuente y con la misma licencia.
+- **Contenido** (textos, imágenes y PDF): [CC BY-NC-SA 4.0](LICENSE-CONTENIDO). Puedes compartirlo y adaptarlo sin fines comerciales, citando la fuente y con la misma licencia. **El uso comercial de los textos queda reservado al autor**, que puede venderlos o autorizarlo aparte: si te interesa, abre un *issue*.
 
 Los archivos de `secciones/` llevan las dos: el código, AGPL; el texto que contienen, CC BY-NC-SA.
 
