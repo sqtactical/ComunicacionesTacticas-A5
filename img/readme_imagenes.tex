@@ -1,0 +1,42 @@
+% !TEX program = xelatex
+% SPDX-License-Identifier: AGPL-3.0-only
+% Imagenes del README: pagina 1, banner; pagina 2, fichas. Desde la carpeta principal:
+%   xelatex img/readme_imagenes.tex   (dos pasadas)
+%   pdftoppm -r 144 -jpeg readme_imagenes.pdf img/readme   (y renombrar a banner.jpg y fichas.jpg)
+\def\camuflaje{multicam}
+\input{airsoft_estilo}
+\geometry{paperwidth=800bp,paperheight=300bp,margin=0pt}
+\ClearShipoutPictureFG
+\newcommand{\hoja}[6]{% x, y, giro, pagina, ancho, archivo (alto = ancho x 1,414)
+  \node[rotate=#3,inner sep=0pt,fill=black,opacity=0.45,minimum width=#5bp,minimum height=1.414*#5bp]
+    at ($(#1,#2)+(4,-5)$) {};
+  \node[rotate=#3,inner sep=0pt,fill=white] at (#1,#2)
+    {\includegraphics[page=#4,width=#5bp]{pdf/ComunicacionesTacticas_#6.pdf}};}
+\newcommand{\lienzo}[1]{\clearpage\null
+  \begin{tikzpicture}[remember picture,overlay,x=1bp,y=1bp,shift={(current page.south west)}]
+  \clip (0,0) rectangle (800,300);
+  \node[inner sep=0pt] at (400,150) {\includegraphics[width=800bp]{portadas/camo_multicam_portada.jpg}};
+  #1\end{tikzpicture}}
+\newcommand{\txt}[4]{\node[anchor=base west,inner sep=0pt,text=#1,font=#2] at (#3) {#4};}
+\begin{document}
+\lienzo{
+  \hoja{716}{140}{-10}{26}{136}{multicam}
+  \hoja{650}{147}{-4}{72}{136}{multicam}
+  \hoja{584}{150}{2}{46}{136}{multicam}
+  \hoja{515}{150}{8}{1}{140}{multicam}
+  \fill[grisportada] (34,132) rectangle (400,256);
+  \draw[black,line width=1pt] (34,132) rectangle (400,256);
+  \txt{black}{\titfont\fontsize{43}{43}\selectfont}{49,205}{\tituloA}
+  \txt{black}{\titfont\fontsize{43}{43}\selectfont}{49,157}{\tituloB}
+  \txt{white}{\titfont\fontsize{26}{26}\selectfont}{34,96}{\subtitulo}
+  \txt{white}{\bfseries\fontsize{15}{15}\selectfont}{34,64}{Guía de radio para airsoft, de lo básico a lo avanzado}
+  \txt{white}{\titfont\fontsize{17}{17}\selectfont}{34,30}{\usuariogithub}
+}
+\lienzo{
+  \hoja{88}{150}{5}{1}{136}{fichas_A6_paginas}
+  \hoja{244}{150}{-3}{2}{136}{fichas_A6_paginas}
+  \hoja{400}{150}{2}{4}{136}{fichas_A6_paginas}
+  \hoja{556}{150}{-2}{5}{136}{fichas_A6_paginas}
+  \hoja{712}{150}{4}{7}{136}{fichas_A6_paginas}
+}
+\end{document}
