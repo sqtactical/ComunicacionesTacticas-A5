@@ -43,34 +43,26 @@ Gratis y sin registro. El contenido es el mismo en las cuatro: **elige tu camufl
 
 Cada página lleva su nivel arriba a la derecha, para que leas solo lo que necesitas.
 
-| Nivel | Para quién | Qué encuentras |
-|:---:|---|---|
-| ![BÁSICO](https://img.shields.io/badge/BÁSICO-D3E7D0?style=for-the-badge) | Cualquier jugador | Poner en marcha una PMR446, hablar sin líos, avisar de un contacto, señales de mano, averías en partida |
-| ![MEDIO](https://img.shields.io/badge/MEDIO-FDD24B?style=for-the-badge) | Jefes de escuadra y radioperadores | Baofeng sin ordenador, antena con BNC, mapa y rumbo, relé, códigos, dos radios, Meshtastic |
-| ![AVANZADO](https://img.shields.io/badge/AVANZADO-F9A774?style=for-the-badge) | Mando y quien quiera exprimir su equipo | Firmwares DMR, cuadro de señales, control de emisiones, ajustar antenas, DMR y ATAK |
+| Nivel | Para quién y qué encuentras |
+|:---:|---|
+| ![BÁSICO](https://img.shields.io/badge/BÁSICO-D3E7D0?style=for-the-badge) | **Cualquier jugador**<br>Poner en marcha una PMR446, hablar sin líos, avisar de un contacto, señales de mano, averías en partida |
+| ![MEDIO](https://img.shields.io/badge/MEDIO-FDD24B?style=for-the-badge) | **Jefes de escuadra y radioperadores**<br>Baofeng sin ordenador, antena con BNC, mapa y rumbo, relé, códigos, dos radios, Meshtastic |
+| ![AVANZADO](https://img.shields.io/badge/AVANZADO-F9A774?style=for-the-badge) | **Mando y quien quiera exprimir su equipo**<br>Firmwares DMR, cuadro de señales, control de emisiones, ajustar antenas, DMR y ATAK |
 
 ### Un vistazo por dentro
 
 <table>
   <tr>
-    <td width="33%"><img src="img/pag_red.png" alt="Página sobre la estructura de la red, con el esquema de mando y dos escuadras"></td>
-    <td width="33%"><img src="img/pag_salute.png" alt="Página sobre el informe SALUTE, letra por letra"></td>
-    <td width="33%"><img src="img/pag_averias.png" alt="Página de averías en partida, con causas y arreglos"></td>
+    <td align="center" width="50%"><img src="img/pag_red.png" alt="Página sobre la estructura de la red, con el esquema de mando y dos escuadras"><br><b>Quién habla con quién</b></td>
+    <td align="center" width="50%"><img src="img/pag_salute.png" alt="Página sobre el informe SALUTE, letra por letra"><br><b>Informar sin olvidarte de nada</b></td>
   </tr>
   <tr>
-    <td align="center">Quién habla con quién</td>
-    <td align="center">Informar sin olvidarte de nada</td>
-    <td align="center">La radio no va: qué mirar</td>
+    <td align="center" width="50%"><img src="img/pag_averias.png" alt="Página de averías en partida, con causas y arreglos"><br><b>La radio no va: qué mirar</b></td>
+    <td align="center" width="50%"><img src="img/pag_antena.png" alt="Página sobre llevar la antena en la hombrera con cable BNC"><br><b>La antena, en la hombrera</b></td>
   </tr>
   <tr>
-    <td><img src="img/pag_antena.png" alt="Página sobre llevar la antena en la hombrera con cable BNC"></td>
-    <td><img src="img/pag_meshtastic.png" alt="Página con los primeros pasos en Meshtastic"></td>
-    <td><img src="img/pag_dmr.png" alt="Página con un ejemplo completo de configuración DMR"></td>
-  </tr>
-  <tr>
-    <td align="center">La antena, en la hombrera</td>
-    <td align="center">Meshtastic desde cero</td>
-    <td align="center">DMR para dos escuadras</td>
+    <td align="center" width="50%"><img src="img/pag_meshtastic.png" alt="Página con los primeros pasos en Meshtastic"><br><b>Meshtastic desde cero</b></td>
+    <td align="center" width="50%"><img src="img/pag_dmr.png" alt="Página con un ejemplo completo de configuración DMR"><br><b>DMR para dos escuadras</b></td>
   </tr>
 </table>
 
